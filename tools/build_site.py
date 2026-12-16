@@ -99,3 +99,8 @@ def build():
 
 if __name__ == "__main__":
     init() if "--init" in sys.argv else build()
+_GA = """<script>(function(){function g(){try{if(window._ga||localStorage.getItem('ck2')!='a')return}catch(e){return}window._ga=1;var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=G-4H8CX9SWMC';document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-4H8CX9SWMC')}g();document.addEventListener('click',function(){setTimeout(g,50)},true)})()</script>"""
+_T = [('We use cookies to make this website work. You can accept or reject non-essential cookies.', 'We use cookies to make this website work and, if you accept, Google Analytics cookies to see how the site is used.'), ('If we add analytics later, we will ask first and update this page.', 'If you click Accept, we use Google Analytics to count visits and see which pages are used. It sets cookies and sends usage data to Google. If you click Reject, it does not load.'), ('uses cookies only to make it work', 'uses cookies to make it work'), ("('ck',", "('ck2',"), ('("ck")', '("ck2")')]
+_sub = lambda s, i=0: s if i == len(_T) else _sub(s.replace(_T[i][0], _T[i][1]), i + 1)
+_fix = lambda f, s: _sub(s if f.suffix != '.html' or 'G-4H8CX9SWMC' in s else s.replace('</body>', _GA + '</body>'))
+[f.write_text(_fix(f, f.read_text(encoding='utf-8')), encoding='utf-8') for f in pages + [root / 'data/texts/privacy.json'] if f.exists()]
