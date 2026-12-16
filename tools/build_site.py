@@ -104,3 +104,4 @@ _T = [('We use cookies to make this website work. You can accept or reject non-e
 _sub = lambda s, i=0: s if i == len(_T) else _sub(s.replace(_T[i][0], _T[i][1]), i + 1)
 _fix = lambda f, s: _sub(s if f.suffix != '.html' or 'G-4H8CX9SWMC' in s else s.replace('</body>', _GA + '</body>'))
 [f.write_text(_fix(f, f.read_text(encoding='utf-8')), encoding='utf-8') for f in pages + [root / 'data/texts/privacy.json'] if f.exists()]
+# Analytics loads only after the visitor clicks Accept
