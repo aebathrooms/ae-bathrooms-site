@@ -105,3 +105,4 @@ _sub = lambda s, i=0: s if i == len(_T) else _sub(s.replace(_T[i][0], _T[i][1]),
 _fix = lambda f, s: _sub(s if f.suffix != '.html' or 'G-4H8CX9SWMC' in s else s.replace('</body>', _GA + '</body>'))
 [f.write_text(_fix(f, f.read_text(encoding='utf-8')), encoding='utf-8') for f in pages + [root / 'data/texts/privacy.json'] if f.exists()]
 # Analytics loads only after the visitor clicks Accept
+[f.write_text(f.read_text(encoding='utf-8').replace('href="https://share.google/wWPUqAQqom1oaCDoS" target="_blank" rel="noopener">Leave a review', 'href="https://g.page/r/CSKZS5ThPD7KEBM/review" target="_blank" rel="noopener">Leave a review'), encoding='utf-8') for f in pages]
