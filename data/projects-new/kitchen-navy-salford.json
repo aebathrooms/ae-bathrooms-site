@@ -1,0 +1,39 @@
+{
+  "title": "Kitchen refurbishment with navy and light grey units, Salford",
+  "order": 0.003,
+  "work": "Kitchen refurbishment including taking down a wall and fitting a new kitchen with navy handleless units, light grey wall units, a wine rack, an extractor hood and a built-in oven and microwave. The granite worktops are being installed separately by another company.",
+  "area": "Salford",
+  "days": 5,
+  "photos": [
+    {
+      "image": "/images/salford-navy-kitchen-before-1.jpg",
+      "label": "Before",
+      "ratio": "4/3",
+      "alt": "Old white gloss kitchen with a built-in oven and hob before the refurbishment"
+    },
+    {
+      "image": "/images/salford-navy-kitchen-after-1.jpg",
+      "label": "After",
+      "ratio": "4/3",
+      "alt": "New kitchen with navy handleless units and light grey wall units in Salford"
+    },
+    {
+      "image": "/images/salford-navy-kitchen-before-2.jpg",
+      "label": "Before",
+      "ratio": "4/3",
+      "alt": "Narrow white kitchen behind a wall before the refurbishment"
+    },
+    {
+      "image": "/images/salford-navy-kitchen-after-2.jpg",
+      "label": "After",
+      "ratio": "4/3",
+      "alt": "New navy kitchen peninsula with a tall oven unit in Salford"
+    },
+    {
+      "image": "/images/salford-navy-kitchen-after-3.jpg",
+      "label": "After",
+      "ratio": "4/3",
+      "alt": "Open-plan kitchen and living room after the wall was taken down in Salford"
+    }
+  ]
+}
