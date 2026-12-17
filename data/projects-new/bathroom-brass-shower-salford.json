@@ -1,0 +1,27 @@
+{
+  "title": "Bathroom refurbishment with walk-in shower and brass fittings, Salford",
+  "order": 0.01,
+  "work": "Full bathroom refurbishment with a walk-in shower, glass screens, a brass rainfall shower, wood-effect shower walls, grey stone-effect walls, patterned grey and white flooring, a wood-effect vanity unit with two basins and brass taps, a round mirror, a new toilet and a white heated towel rail.",
+  "area": "Salford",
+  "days": 5,
+  "photos": [
+    {
+      "image": "/images/salford-grey-gold-bathroom-after-1.jpg",
+      "label": "After",
+      "ratio": "2/3",
+      "alt": "Walk-in shower with glass screens, brass fittings and a white heated towel rail in Salford"
+    },
+    {
+      "image": "/images/salford-grey-gold-bathroom-after-2.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "Vanity unit with two basins, brass taps, a round mirror and a toilet in a Salford bathroom"
+    },
+    {
+      "image": "/images/salford-grey-gold-bathroom-after-3.jpg",
+      "label": "After",
+      "ratio": "4/3",
+      "alt": "Walk-in shower with wood-effect walls and patterned flooring in a Salford bathroom"
+    }
+  ]
+}
