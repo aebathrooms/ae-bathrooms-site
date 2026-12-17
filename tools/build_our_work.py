@@ -2,7 +2,7 @@
 """Rebuild the project list in our-work.html from data/projects.json."""
 import json, html, re, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
-projects = sorted((json.loads(f.read_text(encoding="utf-8")) for f in (root / "data/projects").glob("*.json")), key=lambda p: float(p.get("order") or 9999))
+projects = sorted((json.loads(f.read_text(encoding="utf-8")) for f in (root / "data/projects-new").glob("*.json")), key=lambda p: float(p.get("order") or 9999))
 data = {"projects": projects}
 e = lambda x: html.escape(str(x or ""), quote=True)
 out = []
