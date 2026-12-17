@@ -1,0 +1,39 @@
+{
+  "title": "Bathroom refurbishment with walk-in shower, Salford",
+  "order": 1,
+  "work": "Full bathroom refurbishment. We removed the bath and fitted a walk-in shower with a black framed door and rainfall shower head, marble-effect tiles, built-in niches, a black vanity unit and a new wall-hung toilet with black fittings.",
+  "area": "Salford",
+  "days": "6",
+  "photos": [
+    {
+      "image": "/images/salford-bathroom-01-before-bath.jpg",
+      "label": "Before",
+      "alt": "Bathroom before the refurbishment, with an L-shaped bath, glass screen and grey metro tiles"
+    },
+    {
+      "image": "/images/salford-bathroom-01-after-shower.jpg",
+      "label": "After",
+      "alt": "New walk-in shower with a black framed door, marble-effect tiles and a black vanity unit"
+    },
+    {
+      "image": "/images/salford-bathroom-02-before-toilet-sink.jpg",
+      "label": "Before",
+      "alt": "Toilet, cabinet and pedestal basin before the refurbishment, with grey half-height tiles"
+    },
+    {
+      "image": "/images/salford-bathroom-02-after-toilet-sink.jpg",
+      "label": "After",
+      "alt": "New wall-hung toilet and black vanity unit with marble-effect tiles and black-edged niches"
+    },
+    {
+      "image": "/images/salford-bathroom-03-after-rainfall-shower.jpg",
+      "label": "After",
+      "alt": "Black rainfall shower head, shower controls and a built-in niche in marble-effect tiles"
+    },
+    {
+      "image": "/images/salford-bathroom-04-after-vanity-shower-door.jpg",
+      "label": "After",
+      "alt": "Black vanity unit with white basin next to a black framed shower door"
+    }
+  ]
+}
