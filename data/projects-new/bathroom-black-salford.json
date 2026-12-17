@@ -1,0 +1,33 @@
+{
+  "title": "Shower room refurbishment with black fittings and grey tiles, Salford",
+  "order": 0.0002,
+  "work": "We removed the old shower and tiles and replaced the mouldy walls and ceiling with a new shower room: grey tiling, a black framed quadrant shower enclosure, a black rainfall shower, a vanity basin with a black tap, an LED mirror, a new toilet and ceiling spotlights.",
+  "area": "Salford",
+  "days": 5,
+  "photos": [
+    {
+      "image": "/images/bathroom-black-salford-before-1.jpg",
+      "label": "Before",
+      "ratio": "3/4",
+      "alt": "Old shower with an electric unit, white tiles and a mouldy ceiling before the refurbishment"
+    },
+    {
+      "image": "/images/bathroom-black-salford-before-2.jpg",
+      "label": "Before",
+      "ratio": "4/3",
+      "alt": "Mouldy ceiling with peeling paint above the old shower"
+    },
+    {
+      "image": "/images/bathroom-black-salford-after-1.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New quadrant shower enclosure with black frame, black rainfall shower and grey tiles in Salford"
+    },
+    {
+      "image": "/images/bathroom-black-salford-after-2.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "LED mirror, vanity basin with a black tap and black framed shower in the new shower room"
+    }
+  ]
+}
