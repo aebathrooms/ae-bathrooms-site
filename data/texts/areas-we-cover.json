@@ -67,6 +67,30 @@
       "text": "Astley Bridge"
     },
     {
+      "tag": "li",
+      "text": "Blackrod"
+    },
+    {
+      "tag": "li",
+      "text": "Edgworth"
+    },
+    {
+      "tag": "li",
+      "text": "Great Lever"
+    },
+    {
+      "tag": "li",
+      "text": "Little Lever"
+    },
+    {
+      "tag": "li",
+      "text": "Middlebrook"
+    },
+    {
+      "tag": "li",
+      "text": "Over Hulton"
+    },
+    {
       "tag": "h2",
       "text": "Bury, Prestwich and north - bathroom and kitchen fitting"
     },
@@ -85,6 +109,22 @@
     {
       "tag": "li",
       "text": "Radcliffe"
+    },
+    {
+      "tag": "li",
+      "text": "Ainsworth"
+    },
+    {
+      "tag": "li",
+      "text": "Heywood"
+    },
+    {
+      "tag": "li",
+      "text": "Middleton"
+    },
+    {
+      "tag": "li",
+      "text": "Tottington"
     },
     {
       "tag": "h2",
@@ -127,6 +167,14 @@
       "text": "Ordsall"
     },
     {
+      "tag": "li",
+      "text": "Boothstown"
+    },
+    {
+      "tag": "li",
+      "text": "Irlam"
+    },
+    {
       "tag": "h2",
       "text": "Manchester - bathroom and kitchen fitting"
     },
@@ -149,6 +197,46 @@
     {
       "tag": "li",
       "text": "Cheetham Hill"
+    },
+    {
+      "tag": "li",
+      "text": "Sale"
+    },
+    {
+      "tag": "li",
+      "text": "Stretford"
+    },
+    {
+      "tag": "li",
+      "text": "Trafford"
+    },
+    {
+      "tag": "li",
+      "text": "Urmston"
+    },
+    {
+      "tag": "h2",
+      "text": "Leigh and Chorley - bathroom and kitchen fitting"
+    },
+    {
+      "tag": "li",
+      "text": "Atherton"
+    },
+    {
+      "tag": "li",
+      "text": "Chorley"
+    },
+    {
+      "tag": "li",
+      "text": "Hindley"
+    },
+    {
+      "tag": "li",
+      "text": "Leigh"
+    },
+    {
+      "tag": "li",
+      "text": "Tyldesley"
     },
     {
       "tag": "p",
