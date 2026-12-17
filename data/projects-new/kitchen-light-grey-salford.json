@@ -1,0 +1,45 @@
+{
+  "title": "Kitchen refurbishment with light grey units and black worktops, Salford",
+  "order": 0.005,
+  "work": "Full kitchen refurbishment with new light grey units and black handles, black speckled worktops, a black sink and tap, a built-in hob with a black extractor hood, a patterned splashback, a built-in oven and microwave and wood-effect flooring.",
+  "area": "Salford",
+  "days": 6,
+  "photos": [
+    {
+      "image": "/images/salford-grey-kitchen-before-1.jpg",
+      "label": "Before",
+      "ratio": "4/3",
+      "alt": "Old kitchen sink wall with white units and tiles before the refurbishment"
+    },
+    {
+      "image": "/images/salford-grey-kitchen-after-1.jpg",
+      "label": "After",
+      "ratio": "18/25",
+      "alt": "New kitchen with light grey units, black worktops and a black sink under the window in Salford"
+    },
+    {
+      "image": "/images/salford-grey-kitchen-before-2.jpg",
+      "label": "Before",
+      "ratio": "4/3",
+      "alt": "Old hob and oven wall with white units before the refurbishment"
+    },
+    {
+      "image": "/images/salford-grey-kitchen-after-2.jpg",
+      "label": "After",
+      "ratio": "18/25",
+      "alt": "New hob with black extractor hood, patterned splashback and built-in oven and microwave in Salford"
+    },
+    {
+      "image": "/images/salford-grey-kitchen-before-3.jpg",
+      "label": "Before",
+      "ratio": "4/3",
+      "alt": "Old kitchen with white units, a fridge and a dishwasher before the refurbishment"
+    },
+    {
+      "image": "/images/salford-grey-kitchen-after-3.jpg",
+      "label": "After",
+      "ratio": "18/25",
+      "alt": "New light grey kitchen units with black handles and a tall oven unit in Salford"
+    }
+  ]
+}
