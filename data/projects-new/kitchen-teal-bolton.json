@@ -1,0 +1,63 @@
+{
+  "title": "Kitchen refurbishment with teal units and marble-effect worktops, Bolton",
+  "order": 0.002,
+  "work": "Full kitchen refurbishment. We removed the old kitchen, took the room back to brick, ran new wiring and pipework, put up new plasterboard and plastered the room, then fitted a new teal kitchen with marble-effect worktops and tiling, wood-effect panels and flooring, and a chrome heated towel rail.",
+  "area": "Bolton",
+  "days": 8,
+  "photos": [
+    {
+      "image": "/images/kitchen-teal-bolton-before-1.jpg",
+      "label": "Before",
+      "ratio": "3/4",
+      "alt": "Old cream kitchen wall units with floral tiles before the refurbishment"
+    },
+    {
+      "image": "/images/kitchen-teal-bolton-before-2.jpg",
+      "label": "Before",
+      "ratio": "7/8",
+      "alt": "Old kitchen wall units, extractor hood and hob before the refurbishment"
+    },
+    {
+      "image": "/images/kitchen-teal-bolton-before-3.jpg",
+      "label": "Before",
+      "ratio": "3/4",
+      "alt": "Old kitchen wall with floral tiles and a glazed door before the refurbishment"
+    },
+    {
+      "image": "/images/kitchen-teal-bolton-during-1.jpg",
+      "label": "During",
+      "ratio": "3/4",
+      "alt": "Kitchen taken back to brick with new pipework by the window"
+    },
+    {
+      "image": "/images/kitchen-teal-bolton-during-2.jpg",
+      "label": "During",
+      "ratio": "3/4",
+      "alt": "Bare brick kitchen wall with new electrical wiring"
+    },
+    {
+      "image": "/images/kitchen-teal-bolton-after-1.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New teal kitchen units with marble-effect worktop and under-cabinet lighting in Bolton"
+    },
+    {
+      "image": "/images/kitchen-teal-bolton-after-2.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New teal kitchen with sink, hob, extractor hood and marble-effect tiles"
+    },
+    {
+      "image": "/images/kitchen-teal-bolton-after-3.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New teal wall units with wood-effect panels and a ceiling spotlight"
+    },
+    {
+      "image": "/images/kitchen-teal-bolton-after-4.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "Chrome heated towel rail and wood-effect flooring in the new kitchen"
+    }
+  ]
+}
