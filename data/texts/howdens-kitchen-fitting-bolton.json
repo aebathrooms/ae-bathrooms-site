@@ -8,11 +8,7 @@
     },
     {
       "tag": "p",
-      "text": "We fit Howdens kitchens in Bolton, Manchester and nearby areas. A clean installation from a ready drawing."
-    },
-    {
-      "tag": "p",
-      "text": "Howdens offers its own design service and a trade discount on units. Terms and conditions are set by Howdens, so please check with them."
+      "text": "We fit Howdens kitchens in Bolton, Manchester and nearby areas. Howdens sells to the trade only, so you can buy your kitchen from them through our trade account. Every job comes with a 12 months guarantee on our labour, and we are insured with Covea Insurance (£1,000,000)."
     },
     {
       "tag": "h2",
@@ -24,35 +20,203 @@
     },
     {
       "tag": "li",
-      "text": "Fitting kitchen units (cabinets)"
+      "text": "All plumbing work"
     },
     {
       "tag": "li",
-      "text": "Fitting worktops"
+      "text": "Preparation of walls, floor and ceiling"
     },
     {
       "tag": "li",
-      "text": "Fitting appliances"
+      "text": "Plasterboard and plastering"
     },
     {
-      "tag": "h2",
-      "text": "Free quote with home visit in Bolton and Manchester"
+      "tag": "li",
+      "text": "Removing walls for open-plan kitchens"
+    },
+    {
+      "tag": "li",
+      "text": "Base, wall and tall units"
+    },
+    {
+      "tag": "li",
+      "text": "Laminate and wooden worktops"
+    },
+    {
+      "tag": "li",
+      "text": "Cut-outs for the sink and hob"
+    },
+    {
+      "tag": "li",
+      "text": "Handles, plinths and end panels"
+    },
+    {
+      "tag": "li",
+      "text": "Breakfast bars"
+    },
+    {
+      "tag": "li",
+      "text": "Sink and taps"
+    },
+    {
+      "tag": "li",
+      "text": "Oven and hob"
+    },
+    {
+      "tag": "li",
+      "text": "Extractor hood"
+    },
+    {
+      "tag": "li",
+      "text": "Dishwasher and washing machine"
+    },
+    {
+      "tag": "li",
+      "text": "Fridge and freezer"
+    },
+    {
+      "tag": "li",
+      "text": "Sockets and lighting*"
+    },
+    {
+      "tag": "li",
+      "text": "Tiling and splashbacks"
+    },
+    {
+      "tag": "li",
+      "text": "Vinyl (LVT) or tiled floors"
+    },
+    {
+      "tag": "li",
+      "text": "Ceiling spotlights*"
+    },
+    {
+      "tag": "li",
+      "text": "Radiators"
+    },
+    {
+      "tag": "li",
+      "text": "Painting"
+    },
+    {
+      "tag": "li",
+      "text": "Silicone and cleaning"
     },
     {
       "tag": "p",
-      "text": "We visit your home, measure the job and give you a free quote, with no obligation. 12 months guarantee on our labour."
-    },
-    {
-      "tag": "p",
-      "text": "Howdens is a trademark of its owner. AE Bathrooms and Kitchens Fitters Ltd is a fitting company."
+      "text": "* Gas and electrical work is done by certified specialists. Granite and quartz worktops are made and fitted by a specialist company."
     },
     {
       "tag": "h2",
-      "text": "Why choose us"
+      "text": "Which kitchen suits you?"
+    },
+    {
+      "tag": "h3",
+      "text": "Buy through our trade account"
+    },
+    {
+      "tag": "p",
+      "text": "Best if you have not ordered your kitchen yet"
     },
     {
       "tag": "li",
-      "text": "Free quote with home visit in Bolton and Manchester, no obligation"
+      "text": "You choose the kitchen you like at Howdens"
+    },
+    {
+      "tag": "li",
+      "text": "You buy it through our trade account"
+    },
+    {
+      "tag": "li",
+      "text": "We take out the old kitchen"
+    },
+    {
+      "tag": "li",
+      "text": "We fit the new one and finish the room"
+    },
+    {
+      "tag": "h3",
+      "text": "You already have your Howdens kitchen"
+    },
+    {
+      "tag": "p",
+      "text": "Best if it is ordered or delivered"
+    },
+    {
+      "tag": "li",
+      "text": "We work from your Howdens drawing"
+    },
+    {
+      "tag": "li",
+      "text": "Units and worktops fitted"
+    },
+    {
+      "tag": "li",
+      "text": "Appliances fitted"
+    },
+    {
+      "tag": "li",
+      "text": "Old kitchen removed if you need"
+    },
+    {
+      "tag": "h2",
+      "text": "Your kitchen, day by day*"
+    },
+    {
+      "tag": "p",
+      "text": "* This is the average for our kitchen projects. More complex projects take a little longer, and simpler ones can take less."
+    },
+    {
+      "tag": "h2",
+      "text": "Materials and waste"
+    },
+    {
+      "tag": "p",
+      "text": "Howdens sells to the trade only, so you can buy your kitchen from them through our trade account. We fit it for you."
+    },
+    {
+      "tag": "p",
+      "text": "We buy the plasterboard, plumbing materials and everything needed for the preparation. You can see the receipts and check exactly what we bought, so everything is transparent."
+    },
+    {
+      "tag": "p",
+      "text": "We hire a skip for the old kitchen and rubble, or you can hire your own if you prefer."
+    },
+    {
+      "tag": "h2",
+      "text": "How it works"
+    },
+    {
+      "tag": "p",
+      "text": "Call, WhatsApp or email us."
+    },
+    {
+      "tag": "p",
+      "text": "Usually within a few days of your call, with a quote and no obligation."
+    },
+    {
+      "tag": "p",
+      "text": "Simple, fair payment as the work progresses, in two easy stages."
+    },
+    {
+      "tag": "p",
+      "text": "12 months guarantee on our labour."
+    },
+    {
+      "tag": "h3",
+      "text": "You deal with Adrian directly"
+    },
+    {
+      "tag": "p",
+      "text": "No call centre and no salesman. Adrian Ivanov comes to see your kitchen, gives you the quote and answers the phone. Most kitchens are ready in about 1 week, larger ones can take up to 2 weeks. Gas and electrical work is done by certified specialists."
+    },
+    {
+      "tag": "h2",
+      "text": "Why choose AE Bathrooms and Kitchens Fitters in Bolton and Manchester"
+    },
+    {
+      "tag": "li",
+      "text": "Free quote with home visit, no obligation"
     },
     {
       "tag": "li",
@@ -72,27 +236,63 @@
     },
     {
       "tag": "h2",
-      "text": "How it works"
+      "text": "Kitchen questions"
     },
     {
-      "tag": "li",
-      "text": "Call, WhatsApp or email us."
+      "tag": "h3",
+      "text": "How long does a new kitchen take?"
     },
     {
-      "tag": "li",
-      "text": "Free home visit, usually within a few days of your call, and a quote with no obligation."
+      "tag": "p",
+      "text": "On average about 1 week. Larger projects can take up to 2 weeks."
     },
     {
-      "tag": "li",
-      "text": "Fitting."
+      "tag": "h3",
+      "text": "Can I use my kitchen while you work?"
     },
     {
-      "tag": "li",
-      "text": "Simple, fair payment as the work progresses, in two easy stages."
+      "tag": "p",
+      "text": "No. The kitchen cannot be used while we are working on it."
     },
     {
-      "tag": "li",
-      "text": "12 months guarantee on our labour."
+      "tag": "h3",
+      "text": "How do I pay?"
+    },
+    {
+      "tag": "p",
+      "text": "In two stages. The first 50% once you can see clear progress and we have bought the building materials, and the other 50% when the work is finished."
+    },
+    {
+      "tag": "h3",
+      "text": "Can I buy from Howdens if I am not in the trade?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Howdens sells to the trade only, but you can buy your kitchen from them through our trade account."
+    },
+    {
+      "tag": "h3",
+      "text": "Do you do the gas and electrics?"
+    },
+    {
+      "tag": "p",
+      "text": "Gas and electrical work is done by certified specialists."
+    },
+    {
+      "tag": "h3",
+      "text": "Is your work guaranteed?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes, we give a 12-month guarantee on our labour, and we are insured with Covea Insurance for £1,000,000."
+    },
+    {
+      "tag": "h2",
+      "text": "Recent kitchens"
+    },
+    {
+      "tag": "p",
+      "text": "Howdens is a trademark of its owner. AE Bathrooms and Kitchens Fitters Ltd is a fitting company."
     }
   ]
 }
