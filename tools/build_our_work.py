@@ -11,7 +11,7 @@ for p in data["projects"]:
     out.append(f"<h2>{e(p['title'])}</h2><p><b>Work:</b> {e(p['work'])} &middot; <b>Area:</b> {e(p['area'])}{days}</p><div class=\"cards\" style=\"grid-template-columns:1fr 1fr\">")
     for ph in p.get("photos") or []:
         img = (ph.get("image") or "").lstrip("/")
-        out.append(f"<figure style=\"margin:0\"><img src=\"{e(img)}\" alt=\"{e(ph.get('alt') or (p['title'] + (' - ' + ph['label'] if ph.get('label') else '')))}\" loading=\"lazy\" style=\"width:100%;height:260px;object-fit:cover;border-radius:10px\"><figcaption class=\"pv\">{e(ph.get('label'))}</figcaption></figure>")
+        out.append(f"<figure style=\"margin:0\"><img src=\"{e(img)}\" alt=\"{e(ph.get('alt') or (p['title'] + (' - ' + ph['label'] if ph.get('label') else '')))}\" loading=\"lazy\" style=\"width:100%;{'height:auto;aspect-ratio:' + e(ph['ratio']) + ';' if ph.get('ratio') else 'height:260px;'}object-fit:cover;border-radius:10px\"><figcaption class=\"pv\">{e(ph.get('label'))}</figcaption></figure>")
     out.append("</div>")
 page = root / "our-work.html"
 s = page.read_text(encoding="utf-8")
