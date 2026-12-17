@@ -1,0 +1,63 @@
+{
+  "title": "Walk-in shower room in Westhoughton",
+  "order": 0.00001,
+  "work": "The old bath was taken out and replaced with a large walk-in shower with a glass screen and a rainfall shower head. Large stone-effect tiles on the walls and floor, a wall-hung vanity basin, a new toilet, LED mirror cabinets and a chrome heated towel rail.",
+  "area": "Westhoughton",
+  "days": 5,
+  "photos": [
+    {
+      "image": "/images/wb-before-1.jpg",
+      "label": "Before",
+      "ratio": "3/4",
+      "alt": "Old bathroom with beige tiles, pedestal basin, toilet and bath"
+    },
+    {
+      "image": "/images/wb-before-2.jpg",
+      "label": "Before",
+      "ratio": "3/4",
+      "alt": "Old pedestal basin, toilet and bath with brown floor tiles"
+    },
+    {
+      "image": "/images/wb-before-3.jpg",
+      "label": "Before",
+      "ratio": "3/4",
+      "alt": "Old chrome towel rail and mirror cabinet"
+    },
+    {
+      "image": "/images/wb-before-4.jpg",
+      "label": "Before",
+      "ratio": "4/3",
+      "alt": "Old shower over the bath with a glass screen"
+    },
+    {
+      "image": "/images/wb-before-5.jpg",
+      "label": "Before",
+      "ratio": "5/3",
+      "alt": "Old bath with glass screen seen from above"
+    },
+    {
+      "image": "/images/wb-after-1.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New shower room with stone-effect tiles, vanity basin, toilet and LED mirror cabinets"
+    },
+    {
+      "image": "/images/wb-after-2.jpg",
+      "label": "After",
+      "ratio": "4/3",
+      "alt": "New walk-in shower with glass screen and rainfall shower head"
+    },
+    {
+      "image": "/images/wb-after-3.jpg",
+      "label": "After",
+      "ratio": "4/3",
+      "alt": "New shower room with walk-in shower, wall-hung vanity basin and towel rail"
+    },
+    {
+      "image": "/images/wb-after-4.jpg",
+      "label": "After",
+      "ratio": "4/3",
+      "alt": "New shower room with LED mirror cabinets and walk-in shower"
+    }
+  ]
+}
