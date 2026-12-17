@@ -1,0 +1,29 @@
+{
+  "title": "Bathroom refurbishment with marble-effect wall panels, Bolton",
+  "order": 0.5,
+  "work": "Full bathroom refurbishment. We removed the old jacuzzi bath and pedestal basin and fitted a new bath with an electric shower, marble-effect wall panels, dark flooring, spotlights, a white vanity unit with black handles and a new toilet.",
+  "area": "Bolton",
+  "days": "5",
+  "photos": [
+    {
+      "image": "/images/bolton-bathroom-01-before-jacuzzi-bath.jpg",
+      "label": "Before",
+      "alt": "Bathroom before the refurbishment, with a jacuzzi bath, white wall tiles and a chrome towel rail"
+    },
+    {
+      "image": "/images/bolton-bathroom-01-after-bath-toilet.jpg",
+      "label": "After",
+      "alt": "New bathroom with marble-effect wall panels, a bath with electric shower, toilet and dark flooring"
+    },
+    {
+      "image": "/images/bolton-bathroom-02-before-basin.jpg",
+      "label": "Before",
+      "alt": "Old white pedestal basin with white wall tiles and a patterned tile border"
+    },
+    {
+      "image": "/images/bolton-bathroom-02-after-vanity-bath.jpg",
+      "label": "After",
+      "alt": "New white vanity unit with black tap and handles next to a bath with marble-effect wall panels"
+    }
+  ]
+}
