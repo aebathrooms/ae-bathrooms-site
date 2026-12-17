@@ -20,27 +20,195 @@
     },
     {
       "tag": "li",
-      "text": "Fitting kitchen units (cabinets)"
+      "text": "All plumbing work"
     },
     {
       "tag": "li",
-      "text": "Fitting worktops"
+      "text": "Preparation of walls, floor and ceiling"
     },
     {
       "tag": "li",
-      "text": "Fitting appliances"
+      "text": "Plasterboard and plastering"
     },
     {
-      "tag": "h2",
-      "text": "Fitting ready-made Howdens and Wren kitchens"
+      "tag": "li",
+      "text": "Removing walls for open-plan kitchens"
+    },
+    {
+      "tag": "li",
+      "text": "Base, wall and tall units"
+    },
+    {
+      "tag": "li",
+      "text": "Laminate and wooden worktops"
+    },
+    {
+      "tag": "li",
+      "text": "Cut-outs for the sink and hob"
+    },
+    {
+      "tag": "li",
+      "text": "Handles, plinths and end panels"
+    },
+    {
+      "tag": "li",
+      "text": "Breakfast bars"
+    },
+    {
+      "tag": "li",
+      "text": "Sink and taps"
+    },
+    {
+      "tag": "li",
+      "text": "Oven and hob"
+    },
+    {
+      "tag": "li",
+      "text": "Extractor hood"
+    },
+    {
+      "tag": "li",
+      "text": "Dishwasher and washing machine"
+    },
+    {
+      "tag": "li",
+      "text": "Fridge and freezer"
+    },
+    {
+      "tag": "li",
+      "text": "Sockets and lighting*"
+    },
+    {
+      "tag": "li",
+      "text": "Tiling and splashbacks"
+    },
+    {
+      "tag": "li",
+      "text": "Vinyl (LVT) or tiled floors"
+    },
+    {
+      "tag": "li",
+      "text": "Ceiling spotlights*"
+    },
+    {
+      "tag": "li",
+      "text": "Radiators"
+    },
+    {
+      "tag": "li",
+      "text": "Painting"
+    },
+    {
+      "tag": "li",
+      "text": "Silicone and cleaning"
     },
     {
       "tag": "p",
-      "text": "Clean fitting from a ready drawing. Howdens offers its own design service and a trade discount on units; terms and conditions are set by Howdens, so check with them."
+      "text": "* Gas and electrical work is done by certified specialists. Granite and quartz worktops are made and fitted by a specialist company."
     },
     {
       "tag": "h2",
-      "text": "Two ways to a new kitchen"
+      "text": "Which kitchen suits you?"
+    },
+    {
+      "tag": "h3",
+      "text": "Full kitchen refurbishment"
+    },
+    {
+      "tag": "p",
+      "text": "Best if the whole room needs doing"
+    },
+    {
+      "tag": "li",
+      "text": "Old kitchen out"
+    },
+    {
+      "tag": "li",
+      "text": "New pipework, plasterboard and plastering"
+    },
+    {
+      "tag": "li",
+      "text": "Units, worktops and appliances fitted"
+    },
+    {
+      "tag": "li",
+      "text": "Tiling, flooring and finishing"
+    },
+    {
+      "tag": "h3",
+      "text": "You have the kitchen, we fit it"
+    },
+    {
+      "tag": "p",
+      "text": "Best if you have already chosen your kitchen"
+    },
+    {
+      "tag": "li",
+      "text": "Howdens, Wren or another supplier"
+    },
+    {
+      "tag": "li",
+      "text": "We work from your drawing"
+    },
+    {
+      "tag": "li",
+      "text": "Units, worktops and appliances fitted"
+    },
+    {
+      "tag": "li",
+      "text": "Old kitchen removed if you need"
+    },
+    {
+      "tag": "h2",
+      "text": "Your kitchen, day by day*"
+    },
+    {
+      "tag": "p",
+      "text": "* This is the average for our kitchen projects. More complex projects take a little longer, and simpler ones can take less."
+    },
+    {
+      "tag": "h2",
+      "text": "Materials and waste"
+    },
+    {
+      "tag": "p",
+      "text": "We work with Howdens. Howdens sells to the trade only, so you can buy your kitchen from them through our trade account. Prefer another supplier? No problem."
+    },
+    {
+      "tag": "p",
+      "text": "We buy the plasterboard, plumbing materials and everything needed for the preparation. You can see the receipts and check exactly what we bought, so everything is transparent."
+    },
+    {
+      "tag": "p",
+      "text": "We hire a skip for the old kitchen and rubble, or you can hire your own if you prefer."
+    },
+    {
+      "tag": "h2",
+      "text": "How it works"
+    },
+    {
+      "tag": "p",
+      "text": "Call, WhatsApp or email us."
+    },
+    {
+      "tag": "p",
+      "text": "Usually within a few days of your call, with a quote and no obligation."
+    },
+    {
+      "tag": "p",
+      "text": "Simple, fair payment as the work progresses, in two easy stages."
+    },
+    {
+      "tag": "p",
+      "text": "12 months guarantee on our labour."
+    },
+    {
+      "tag": "h3",
+      "text": "You deal with Adrian directly"
+    },
+    {
+      "tag": "p",
+      "text": "No call centre and no salesman. Adrian Ivanov comes to see your kitchen, gives you the quote and answers the phone. Most kitchens are ready in about 1 week, larger ones can take up to 2 weeks. Gas and electrical work is done by certified specialists."
     },
     {
       "tag": "h2",
@@ -48,7 +216,7 @@
     },
     {
       "tag": "li",
-      "text": "Free quote with home visit in Bolton and Manchester, no obligation"
+      "text": "Free quote with home visit, no obligation"
     },
     {
       "tag": "li",
@@ -68,23 +236,59 @@
     },
     {
       "tag": "h2",
-      "text": "How it works"
+      "text": "Kitchen questions"
     },
     {
-      "tag": "li",
-      "text": "Call, WhatsApp or email us."
+      "tag": "h3",
+      "text": "How long does a new kitchen take?"
     },
     {
-      "tag": "li",
-      "text": "Free home visit, usually within a few days of your call, and a quote with no obligation."
+      "tag": "p",
+      "text": "On average about 1 week. Larger projects can take up to 2 weeks."
     },
     {
-      "tag": "li",
-      "text": "Simple, fair payment as the work progresses, in two easy stages."
+      "tag": "h3",
+      "text": "Can I use my kitchen while you work?"
     },
     {
-      "tag": "li",
-      "text": "12 months guarantee on our labour."
+      "tag": "p",
+      "text": "No. The kitchen cannot be used while we are working on it."
+    },
+    {
+      "tag": "h3",
+      "text": "How do I pay?"
+    },
+    {
+      "tag": "p",
+      "text": "In two stages: 50% and 50%."
+    },
+    {
+      "tag": "h3",
+      "text": "Can I buy the kitchen myself?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Howdens sells to the trade only, but you can buy from them through our trade account. You can also choose Wren or another supplier and we will fit it."
+    },
+    {
+      "tag": "h3",
+      "text": "Do you do the gas and electrics?"
+    },
+    {
+      "tag": "p",
+      "text": "Gas and electrical work is done by certified specialists."
+    },
+    {
+      "tag": "h3",
+      "text": "Is your work guaranteed?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes, we give a 12-month guarantee on our labour, and we are insured with Covea Insurance for £1,000,000."
+    },
+    {
+      "tag": "h2",
+      "text": "Recent kitchens"
     }
   ]
 }
