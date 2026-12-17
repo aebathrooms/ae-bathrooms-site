@@ -1,0 +1,21 @@
+{
+  "title": "Bathroom refurbishment with copper shower and feature tiles, Walkden",
+  "order": 0.05,
+  "work": "Full bathroom refurbishment with a bath and overhead rainfall shower, a ribbed glass screen, brushed copper taps and shower, textured cream feature tiles, large floor tiles, a grey vanity unit with a marble-effect top, a mirror cabinet, a new toilet, spotlights and a heated towel rail.",
+  "area": "Walkden",
+  "days": "5",
+  "photos": [
+    {
+      "image": "/images/walkden-copper-bathroom-after-1.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New bathroom with a grey vanity unit, textured cream feature tiles, a bath with a ribbed glass screen and a heated towel rail"
+    },
+    {
+      "image": "/images/walkden-copper-bathroom-after-2.jpg",
+      "label": "After",
+      "ratio": "4/3",
+      "alt": "Brushed copper rainfall shower over a bath with a ribbed glass screen next to a grey vanity unit"
+    }
+  ]
+}
