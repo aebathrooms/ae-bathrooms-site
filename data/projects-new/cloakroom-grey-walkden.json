@@ -1,0 +1,33 @@
+{
+  "title": "Cloakroom toilet refurbishment with grey tiles, Walkden",
+  "order": 0.0005,
+  "work": "We boarded the back wall with a built-in recess and a concealed cistern, then fitted a new toilet, a compact basin with a dark wood vanity unit, a mirror, and grey stone-effect wall and floor tiles with chrome trim.",
+  "area": "Walkden",
+  "days": 3,
+  "photos": [
+    {
+      "image": "/images/wc-grey-walkden-during-1.jpg",
+      "label": "During",
+      "ratio": "3/4",
+      "alt": "Cloakroom toilet during the refurbishment with new boarding and pipework"
+    },
+    {
+      "image": "/images/wc-grey-walkden-during-2.jpg",
+      "label": "During",
+      "ratio": "3/4",
+      "alt": "New boarded wall with a built-in recess and concealed cistern frame"
+    },
+    {
+      "image": "/images/wc-grey-walkden-after-1.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New cloakroom toilet with grey tiles, compact basin and dark wood vanity unit in Walkden"
+    },
+    {
+      "image": "/images/wc-grey-walkden-after-2.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "Finished cloakroom with a tiled recess, chrome trim, mirror and back-to-wall toilet"
+    }
+  ]
+}
