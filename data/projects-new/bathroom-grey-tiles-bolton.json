@@ -1,0 +1,33 @@
+{
+  "title": "Bathroom refurbishment with walk-in shower and grey tiles, Bolton",
+  "order": 0.25,
+  "work": "Full bathroom refurbishment. We removed the bath and fitted a walk-in shower with a glass screen and black rainfall shower, grey tiles on the walls and floor, a black vanity unit, a new toilet, an oval mirror and a black heated towel rail in place of the old radiator.",
+  "area": "Bolton",
+  "days": "5",
+  "photos": [
+    {
+      "image": "/images/bolton-grey-bathroom-before-1.jpg",
+      "label": "Before",
+      "ratio": "4/3",
+      "alt": "Old toilet, pedestal basin and radiator with blue and white mosaic tiles before the refurbishment"
+    },
+    {
+      "image": "/images/bolton-grey-bathroom-before-2.jpg",
+      "label": "Before",
+      "ratio": "4/3",
+      "alt": "Old bath with a shower screen and curtain and blue mosaic tiles before the refurbishment"
+    },
+    {
+      "image": "/images/bolton-grey-bathroom-after-1.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New grey tiled bathroom with a walk-in shower, toilet, black vanity unit, oval mirror and black heated towel rail"
+    },
+    {
+      "image": "/images/bolton-grey-bathroom-after-2.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New walk-in shower with a glass screen, black rainfall shower and grey tiles"
+    }
+  ]
+}
