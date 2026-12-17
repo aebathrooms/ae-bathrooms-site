@@ -1,0 +1,45 @@
+{
+  "title": "Cloakroom toilet in Westhoughton",
+  "order": 0.000005,
+  "work": "A full cloakroom refurbishment with large grey stone-effect wall tiles, patterned grey and white floor tiles, a new close-coupled toilet, a slimline vanity basin with a chrome tap, a mirror and a dark grey heated towel rail.",
+  "area": "Westhoughton",
+  "days": 3,
+  "photos": [
+    {
+      "image": "/images/westhoughton-cloakroom-before-1.jpg",
+      "label": "Before",
+      "ratio": "4/5",
+      "alt": "Cloakroom in Westhoughton before refurbishment with old pink toilet and wood-effect floor"
+    },
+    {
+      "image": "/images/westhoughton-cloakroom-before-2.jpg",
+      "label": "Before",
+      "ratio": "4/5",
+      "alt": "Old pink basin in a Westhoughton cloakroom before refurbishment"
+    },
+    {
+      "image": "/images/westhoughton-cloakroom-before-3.jpg",
+      "label": "Before",
+      "ratio": "5/9",
+      "alt": "Westhoughton cloakroom before refurbishment with old basin and coat rack"
+    },
+    {
+      "image": "/images/westhoughton-cloakroom-after-1.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "Finished Westhoughton cloakroom with new toilet, grey wall tiles and patterned floor"
+    },
+    {
+      "image": "/images/westhoughton-cloakroom-after-2.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New slimline basin, mirror, heated towel rail and toilet in a Westhoughton cloakroom"
+    },
+    {
+      "image": "/images/westhoughton-cloakroom-after-3.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New slimline vanity basin, mirror and patterned floor tiles in a Westhoughton cloakroom"
+    }
+  ]
+}
