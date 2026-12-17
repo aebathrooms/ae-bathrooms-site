@@ -1,0 +1,51 @@
+{
+  "title": "Kitchen refurbishment with light grey gloss units and wooden worktops, Bolton",
+  "order": 0.001,
+  "work": "We fitted a new kitchen with light grey gloss units, wooden worktops, grey marble-effect tiling, a black sink and tap, a gas hob with a stainless steel extractor hood, ceiling spotlights and wood-effect flooring.",
+  "area": "Bolton",
+  "days": 5,
+  "photos": [
+    {
+      "image": "/images/kitchen-gloss-bolton-during-1.jpg",
+      "label": "During",
+      "ratio": "1/1",
+      "alt": "Gas hob and extractor hood during the kitchen installation"
+    },
+    {
+      "image": "/images/kitchen-gloss-bolton-during-2.jpg",
+      "label": "During",
+      "ratio": "1/1",
+      "alt": "New kitchen units during the installation, before the tiling"
+    },
+    {
+      "image": "/images/kitchen-gloss-bolton-during-3.jpg",
+      "label": "During",
+      "ratio": "1/1",
+      "alt": "Kitchen during the installation, seen through an opening in the wall"
+    },
+    {
+      "image": "/images/kitchen-gloss-bolton-after-1.jpg",
+      "label": "After",
+      "ratio": "1/1",
+      "alt": "New light grey gloss kitchen with wooden worktops and grey marble-effect tiles in Bolton"
+    },
+    {
+      "image": "/images/kitchen-gloss-bolton-after-2.jpg",
+      "label": "After",
+      "ratio": "1/1",
+      "alt": "Light grey gloss wall units, extractor hood and ceiling spotlights in the new kitchen"
+    },
+    {
+      "image": "/images/kitchen-gloss-bolton-after-3.jpg",
+      "label": "After",
+      "ratio": "1/1",
+      "alt": "Wooden worktops, black sink and grey marble-effect splashback tiles"
+    },
+    {
+      "image": "/images/kitchen-gloss-bolton-after-4.jpg",
+      "label": "After",
+      "ratio": "1/1",
+      "alt": "U-shaped kitchen with gloss units, wooden worktops and wood-effect flooring"
+    }
+  ]
+}
