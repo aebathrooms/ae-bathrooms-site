@@ -1,0 +1,33 @@
+{
+  "title": "Bathroom in Bromley Cross",
+  "order": 0.00005,
+  "work": "A full bathroom fitted with large grey wood-effect tiles on the walls and floor, a mosaic feature strip, two built-in tiled shelves, a P-shaped bath with a glass screen and rainfall shower, a white vanity basin and a close-coupled toilet.",
+  "area": "Bromley Cross",
+  "days": 5,
+  "photos": [
+    {
+      "image": "/images/bc-during-1.jpg",
+      "label": "During",
+      "ratio": "3/4",
+      "alt": "Bathroom with grey wood-effect tiles, built-in shelves and a new bath during fitting"
+    },
+    {
+      "image": "/images/bc-during-2.jpg",
+      "label": "During",
+      "ratio": "3/4",
+      "alt": "P-shaped bath and mosaic feature strip during the bathroom fitting"
+    },
+    {
+      "image": "/images/bc-during-3.jpg",
+      "label": "During",
+      "ratio": "3/4",
+      "alt": "Grey tiled walls with a mosaic strip above the new bath before the taps are fitted"
+    },
+    {
+      "image": "/images/bc-after-1.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "Finished bathroom with P-shaped bath, glass screen, vanity basin and toilet"
+    }
+  ]
+}
