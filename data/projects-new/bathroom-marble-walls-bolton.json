@@ -1,0 +1,45 @@
+{
+  "title": "Bathroom refurbishment with walk-in shower and marble-effect walls, Bolton",
+  "order": 0.1,
+  "work": "Full bathroom refurbishment. We removed the bath and fitted a walk-in shower with a glass screen and rainfall shower, marble-effect walls, grey marble-effect floor tiles, a gloss ceiling with spotlights, a white wall-hung vanity unit, a new mirror, a new toilet with a hand-held bidet spray and a chrome heated towel rail.",
+  "area": "Bolton",
+  "days": "5",
+  "photos": [
+    {
+      "image": "/images/bolton-marble-bathroom-before-1.jpg",
+      "label": "Before",
+      "ratio": "3/4",
+      "alt": "Old bath with a shower curtain and a toilet before the refurbishment"
+    },
+    {
+      "image": "/images/bolton-marble-bathroom-after-1.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New bathroom with a walk-in shower, marble-effect walls, grey floor tiles and a white wall-hung vanity unit"
+    },
+    {
+      "image": "/images/bolton-marble-bathroom-before-2.jpg",
+      "label": "Before",
+      "ratio": "3/4",
+      "alt": "Old pedestal basin, mirror and toilet before the refurbishment"
+    },
+    {
+      "image": "/images/bolton-marble-bathroom-after-3.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New walk-in shower, toilet, chrome heated towel rail and white vanity unit seen from the door"
+    },
+    {
+      "image": "/images/bolton-marble-bathroom-before-3.jpg",
+      "label": "Before",
+      "ratio": "3/4",
+      "alt": "Old pedestal basin, toilet and bath with a beige panel before the refurbishment"
+    },
+    {
+      "image": "/images/bolton-marble-bathroom-after-2.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "White wall-hung vanity unit with a mirror against marble-effect walls"
+    }
+  ]
+}
