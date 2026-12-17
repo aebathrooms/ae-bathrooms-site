@@ -12,19 +12,279 @@
     },
     {
       "tag": "h2",
-      "text": "Bathroom"
+      "text": "What is included"
     },
     {
-      "tag": "h2",
-      "text": "Kitchen"
+      "tag": "li",
+      "text": "Old bathroom out"
     },
     {
-      "tag": "h2",
-      "text": "Next step"
+      "tag": "li",
+      "text": "All plumbing work"
+    },
+    {
+      "tag": "li",
+      "text": "Waterproofing (tanking)"
+    },
+    {
+      "tag": "li",
+      "text": "Tiles or UPVC panels"
+    },
+    {
+      "tag": "li",
+      "text": "Bath or shower"
+    },
+    {
+      "tag": "li",
+      "text": "Toilet, basin and radiator"
+    },
+    {
+      "tag": "li",
+      "text": "Old kitchen out"
+    },
+    {
+      "tag": "li",
+      "text": "All plumbing work"
+    },
+    {
+      "tag": "li",
+      "text": "Base, wall and tall units"
+    },
+    {
+      "tag": "li",
+      "text": "Laminate and wooden worktops"
+    },
+    {
+      "tag": "li",
+      "text": "Sink, taps and appliances"
+    },
+    {
+      "tag": "li",
+      "text": "Tiling and splashbacks"
+    },
+    {
+      "tag": "li",
+      "text": "Preparation in both rooms"
+    },
+    {
+      "tag": "li",
+      "text": "Plasterboard and plastering"
+    },
+    {
+      "tag": "li",
+      "text": "Vinyl (LVT) or tiled floors"
+    },
+    {
+      "tag": "li",
+      "text": "Ceiling spotlights*"
+    },
+    {
+      "tag": "li",
+      "text": "Painting"
+    },
+    {
+      "tag": "li",
+      "text": "Removing walls for open-plan kitchens"
+    },
+    {
+      "tag": "li",
+      "text": "Planning both rooms with you"
+    },
+    {
+      "tag": "li",
+      "text": "Building materials, with receipts"
+    },
+    {
+      "tag": "li",
+      "text": "Skip for the waste"
+    },
+    {
+      "tag": "li",
+      "text": "Gas and electrics through certified specialists*"
+    },
+    {
+      "tag": "li",
+      "text": "Silicone and cleaning"
     },
     {
       "tag": "p",
-      "text": "Call or WhatsApp us to book your free home visit in Bolton and Manchester."
+      "text": "* Gas and electrical work is done by certified specialists. Granite and quartz worktops are made and fitted by a specialist company."
+    },
+    {
+      "tag": "h2",
+      "text": "Why do both together?"
+    },
+    {
+      "tag": "h3",
+      "text": "Your new bathroom"
+    },
+    {
+      "tag": "p",
+      "text": "Tiled or with UPVC panels"
+    },
+    {
+      "tag": "li",
+      "text": "One home visit for both rooms"
+    },
+    {
+      "tag": "li",
+      "text": "One quote for the whole job"
+    },
+    {
+      "tag": "li",
+      "text": "One person to call: Adrian"
+    },
+    {
+      "tag": "h3",
+      "text": "Your new kitchen"
+    },
+    {
+      "tag": "p",
+      "text": "Howdens, Wren or another supplier"
+    },
+    {
+      "tag": "li",
+      "text": "The same team in both rooms"
+    },
+    {
+      "tag": "li",
+      "text": "One plan, no waiting for another firm"
+    },
+    {
+      "tag": "li",
+      "text": "The same 12-month labour guarantee"
+    },
+    {
+      "tag": "h2",
+      "text": "Both rooms, step by step*"
+    },
+    {
+      "tag": "p",
+      "text": "* On average each room takes about 1 week. More complex projects take longer, and simpler ones can take less."
+    },
+    {
+      "tag": "h2",
+      "text": "Materials and waste"
+    },
+    {
+      "tag": "p",
+      "text": "We work with Clifton Trade Bathrooms Bolton (Unit 2, Pullman Court, Lever St, Bolton BL2 1HL). Prefer your own supplier? No problem."
+    },
+    {
+      "tag": "p",
+      "text": "We work with Howdens. Howdens sells to the trade only, so you can buy your kitchen from them through our trade account. Prefer another supplier? No problem."
+    },
+    {
+      "tag": "p",
+      "text": "We buy what is needed for the preparation and you can see the receipts. We hire a skip, or you can hire your own if you prefer."
+    },
+    {
+      "tag": "h2",
+      "text": "How it works"
+    },
+    {
+      "tag": "p",
+      "text": "Call, WhatsApp or email us."
+    },
+    {
+      "tag": "p",
+      "text": "Usually within a few days of your call, with a quote and no obligation."
+    },
+    {
+      "tag": "p",
+      "text": "Simple, fair payment as the work progresses, in two easy stages."
+    },
+    {
+      "tag": "p",
+      "text": "12 months guarantee on our labour."
+    },
+    {
+      "tag": "h3",
+      "text": "You deal with Adrian directly"
+    },
+    {
+      "tag": "p",
+      "text": "No call centre and no salesman. Adrian Ivanov comes to see both rooms, gives you the quote and answers the phone. Each room usually takes about 1 week, larger ones can take up to 2 weeks. Gas and electrical work is done by certified specialists."
+    },
+    {
+      "tag": "h2",
+      "text": "Why choose AE Bathrooms and Kitchens Fitters in Bolton and Manchester"
+    },
+    {
+      "tag": "li",
+      "text": "Free quote with home visit, no obligation"
+    },
+    {
+      "tag": "li",
+      "text": "12 months guarantee on our labour"
+    },
+    {
+      "tag": "li",
+      "text": "Insured with Covea Insurance, £1,000,000, valid until 23 October 2027"
+    },
+    {
+      "tag": "li",
+      "text": "Working since 2019, run by Adrian Ivanov"
+    },
+    {
+      "tag": "li",
+      "text": "Open every day, 8:00 to 18:00"
+    },
+    {
+      "tag": "h2",
+      "text": "Common questions"
+    },
+    {
+      "tag": "h3",
+      "text": "How long do both rooms take?"
+    },
+    {
+      "tag": "p",
+      "text": "On average each room takes about 1 week. Larger projects can take longer."
+    },
+    {
+      "tag": "h3",
+      "text": "Can I use my kitchen while you work?"
+    },
+    {
+      "tag": "p",
+      "text": "No. The kitchen cannot be used while we are working on it."
+    },
+    {
+      "tag": "h3",
+      "text": "How do I pay?"
+    },
+    {
+      "tag": "p",
+      "text": "In two stages. The first 50% once you can see clear progress and we have bought the building materials, and the other 50% when the work is finished."
+    },
+    {
+      "tag": "h3",
+      "text": "Can I choose my own bathroom and kitchen?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. We work with Clifton Trade Bathrooms and Howdens, and you are welcome to use another supplier."
+    },
+    {
+      "tag": "h3",
+      "text": "Do you do the gas and electrics?"
+    },
+    {
+      "tag": "p",
+      "text": "Gas and electrical work is done by certified specialists."
+    },
+    {
+      "tag": "h3",
+      "text": "Is your work guaranteed?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes, we give a 12-month guarantee on our labour, and we are insured with Covea Insurance for £1,000,000."
+    },
+    {
+      "tag": "h2",
+      "text": "Recent bathrooms and kitchens"
     }
   ]
 }
