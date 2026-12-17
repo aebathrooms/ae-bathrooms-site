@@ -1,0 +1,45 @@
+{
+  "title": "Ensuite in Westhoughton",
+  "order": 0.00002,
+  "work": "A full ensuite refurbishment with large stone-effect tiles on the walls and floor, a teal tiled feature wall, a free-standing toilet with a concealed cistern, two built-in tiled shelves, a vanity basin, an LED mirror cabinet, a chrome heated towel rail and a new shower with a glass door.",
+  "area": "Westhoughton",
+  "days": 5,
+  "photos": [
+    {
+      "image": "/images/we-before-1.jpg",
+      "label": "Before",
+      "ratio": "3/4",
+      "alt": "Old ensuite shower with a chrome bi-fold door and beige tiles"
+    },
+    {
+      "image": "/images/we-before-2.jpg",
+      "label": "Before",
+      "ratio": "3/4",
+      "alt": "Old ensuite vanity unit with a countertop basin and beige tiles"
+    },
+    {
+      "image": "/images/we-before-3.jpg",
+      "label": "Before",
+      "ratio": "4/3",
+      "alt": "Old ensuite with bi-fold shower, basin and dark floor tiles"
+    },
+    {
+      "image": "/images/we-after-1.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New ensuite with stone-effect tiles, built-in shelves, toilet and chrome towel rail"
+    },
+    {
+      "image": "/images/we-after-2.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New ensuite vanity basin with LED mirror cabinet and teal tiled feature wall"
+    },
+    {
+      "image": "/images/we-after-3.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New ensuite shower with glass door next to the toilet and built-in shelves"
+    }
+  ]
+}
