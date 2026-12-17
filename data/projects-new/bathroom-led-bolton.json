@@ -1,0 +1,39 @@
+{
+  "title": "Shower room refurbishment with marble-effect tiles and LED lighting, Bolton",
+  "order": 0.0001,
+  "work": "We stripped the room back to brick, put up new plasterboard and plastered the ceiling, then fitted marble-effect tiles, a black framed shower, a grey vanity unit with a black tap, an LED mirror, a black heated towel rail, a toilet with a concealed cistern, tiled recesses and blue LED lighting.",
+  "area": "Bolton",
+  "days": 5,
+  "photos": [
+    {
+      "image": "/images/bathroom-led-bolton-during-1.jpg",
+      "label": "During",
+      "ratio": "3/4",
+      "alt": "Bathroom wall stripped back to brick around the window"
+    },
+    {
+      "image": "/images/bathroom-led-bolton-during-2.jpg",
+      "label": "During",
+      "ratio": "3/4",
+      "alt": "New plasterboard walls with a built-in recess"
+    },
+    {
+      "image": "/images/bathroom-led-bolton-during-3.jpg",
+      "label": "During",
+      "ratio": "3/4",
+      "alt": "Newly plastered bathroom ceiling and boarded walls"
+    },
+    {
+      "image": "/images/bathroom-led-bolton-after-1.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New shower room with marble-effect tiles, black heated towel rail and blue LED lighting in Bolton"
+    },
+    {
+      "image": "/images/bathroom-led-bolton-after-2.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "Grey vanity unit with a black tap, LED mirror and black framed shower"
+    }
+  ]
+}
