@@ -1,0 +1,33 @@
+{
+  "title": "Bathroom refurbishment with olive green tiles and brass fittings, Westhoughton",
+  "order": 0.02,
+  "work": "Full bathroom refurbishment with a bath and glass screen, a brass traditional-style shower and taps, an olive green brick tile feature wall, cream wall tiles with a botanical border, terrazzo-effect flooring, a white vanity unit, a new toilet, a storage cupboard and a white heated towel rail.",
+  "area": "Westhoughton",
+  "days": 5,
+  "photos": [
+    {
+      "image": "/images/westhoughton-olive-bathroom-after-1.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "Bath with glass screen, brass shower and olive green tiled wall in Westhoughton"
+    },
+    {
+      "image": "/images/westhoughton-olive-bathroom-after-2.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "White vanity unit, toilet and white heated towel rail in a Westhoughton bathroom"
+    },
+    {
+      "image": "/images/westhoughton-olive-bathroom-after-3.jpg",
+      "label": "After",
+      "ratio": "4/3",
+      "alt": "Bath, vanity unit and toilet with olive green feature tiles in Westhoughton"
+    },
+    {
+      "image": "/images/westhoughton-olive-bathroom-after-4.jpg",
+      "label": "After",
+      "ratio": "4/3",
+      "alt": "Vanity unit under the window with a botanical tile border in Westhoughton"
+    }
+  ]
+}
