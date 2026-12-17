@@ -20,11 +20,23 @@
     },
     {
       "tag": "li",
+      "text": "Stripping out the old bathroom"
+    },
+    {
+      "tag": "li",
       "text": "Moving and removing bathroom parts"
     },
     {
       "tag": "li",
-      "text": "Re-plastering and redecorating"
+      "text": "All plumbing work"
+    },
+    {
+      "tag": "li",
+      "text": "Preparation of walls, floor and ceiling"
+    },
+    {
+      "tag": "li",
+      "text": "Waterproofing (tanking)"
     },
     {
       "tag": "li",
@@ -32,11 +44,43 @@
     },
     {
       "tag": "li",
+      "text": "UPVC wall panels"
+    },
+    {
+      "tag": "li",
+      "text": "PVC ceilings with spotlights"
+    },
+    {
+      "tag": "li",
+      "text": "Re-plastering and redecorating"
+    },
+    {
+      "tag": "li",
+      "text": "Vinyl (LVT) or tiled floors"
+    },
+    {
+      "tag": "li",
+      "text": "Underfloor heating"
+    },
+    {
+      "tag": "li",
+      "text": "Built-in shower niches"
+    },
+    {
+      "tag": "li",
       "text": "Wet rooms and shower rooms"
     },
     {
       "tag": "li",
+      "text": "Bath to shower conversions"
+    },
+    {
+      "tag": "li",
       "text": "Shower units and power showers"
+    },
+    {
+      "tag": "li",
+      "text": "Electric showers"
     },
     {
       "tag": "li",
@@ -48,23 +92,139 @@
     },
     {
       "tag": "li",
-      "text": "Heated towel rails, cabinets and mirrors"
+      "text": "Toilets, including wall-hung"
     },
     {
       "tag": "li",
-      "text": "Toilets, basins and vanity units"
+      "text": "Basins and vanity units"
     },
     {
-      "tag": "h2",
-      "text": "Waterproof UPVC panel bathroom"
+      "tag": "li",
+      "text": "Cloakroom toilets"
+    },
+    {
+      "tag": "li",
+      "text": "Radiators and heated towel rails"
+    },
+    {
+      "tag": "li",
+      "text": "Cabinets, mirrors and LED mirrors"
+    },
+    {
+      "tag": "li",
+      "text": "Shaver sockets"
+    },
+    {
+      "tag": "li",
+      "text": "Extractor fans"
     },
     {
       "tag": "p",
-      "text": "A faster way to a new bathroom: waterproof UPVC panels on the walls, click vinyl flooring (LVT) on the floor, and a PVC ceiling with spotlights. No slow tile fixing and no grouting."
+      "text": "Gas and electrical work is done by certified specialists."
     },
     {
       "tag": "h2",
-      "text": "Two ways to a new bathroom"
+      "text": "Tiles or panels? Which bathroom suits you"
+    },
+    {
+      "tag": "h3",
+      "text": "Tiled bathroom"
+    },
+    {
+      "tag": "p",
+      "text": "Best if you want a classic, made-to-measure look"
+    },
+    {
+      "tag": "li",
+      "text": "Huge choice of colours, sizes and patterns"
+    },
+    {
+      "tag": "li",
+      "text": "Walls and floor tiled and grouted"
+    },
+    {
+      "tag": "li",
+      "text": "Waterproofed (tanked) before tiling"
+    },
+    {
+      "tag": "li",
+      "text": "Built-in shower niches possible"
+    },
+    {
+      "tag": "h3",
+      "text": "UPVC panel bathroom"
+    },
+    {
+      "tag": "p",
+      "text": "Best if you want it quicker and easy to clean"
+    },
+    {
+      "tag": "li",
+      "text": "Waterproof panels on the walls"
+    },
+    {
+      "tag": "li",
+      "text": "No grout to scrub or go mouldy"
+    },
+    {
+      "tag": "li",
+      "text": "PVC ceiling with spotlights"
+    },
+    {
+      "tag": "li",
+      "text": "Click vinyl (LVT) floor"
+    },
+    {
+      "tag": "h2",
+      "text": "Your bathroom, day by day*"
+    },
+    {
+      "tag": "p",
+      "text": "* This is the average for our bathroom projects. More complex projects take a little longer, and simpler ones can take less."
+    },
+    {
+      "tag": "h2",
+      "text": "Materials and waste"
+    },
+    {
+      "tag": "p",
+      "text": "We work with Clifton Trade Bathrooms Bolton (Unit 2, Pullman Court, Lever St, Bolton BL2 1HL). Prefer your own supplier? No problem."
+    },
+    {
+      "tag": "p",
+      "text": "We buy the plasterboard, plumbing materials and everything needed for the preparation. You can see the receipts and check exactly what we bought, so everything is transparent."
+    },
+    {
+      "tag": "p",
+      "text": "We hire a skip for the old bathroom and rubble, or you can hire your own if you prefer."
+    },
+    {
+      "tag": "h2",
+      "text": "How it works"
+    },
+    {
+      "tag": "p",
+      "text": "Call, WhatsApp or email us."
+    },
+    {
+      "tag": "p",
+      "text": "Usually within a few days of your call, with a quote and no obligation."
+    },
+    {
+      "tag": "p",
+      "text": "Simple, fair payment as the work progresses, in two easy stages."
+    },
+    {
+      "tag": "p",
+      "text": "12 months guarantee on our labour."
+    },
+    {
+      "tag": "h3",
+      "text": "You deal with Adrian directly"
+    },
+    {
+      "tag": "p",
+      "text": "No call centre and no salesman. Adrian Ivanov comes to see your bathroom, gives you the quote and answers the phone. Most bathrooms are ready in about 1 week, larger ones can take up to 2 weeks. Gas and electrical work is done by certified specialists."
     },
     {
       "tag": "h2",
@@ -72,7 +232,7 @@
     },
     {
       "tag": "li",
-      "text": "Free quote with home visit in Bolton and Manchester, no obligation"
+      "text": "Free quote with home visit, no obligation"
     },
     {
       "tag": "li",
@@ -92,31 +252,55 @@
     },
     {
       "tag": "h2",
-      "text": "How it works"
+      "text": "Bathroom questions"
     },
     {
-      "tag": "li",
-      "text": "Call, WhatsApp or email us."
-    },
-    {
-      "tag": "li",
-      "text": "Free home visit, usually within a few days of your call, and a quote with no obligation."
-    },
-    {
-      "tag": "li",
-      "text": "Simple, fair payment as the work progresses, in two easy stages."
-    },
-    {
-      "tag": "li",
-      "text": "12 months guarantee on our labour."
-    },
-    {
-      "tag": "h2",
-      "text": "Waterproofing (tanking)"
+      "tag": "h3",
+      "text": "How long does a new bathroom take?"
     },
     {
       "tag": "p",
-      "text": "We waterproof the bathroom before tiling, so water stays out of walls and floors."
+      "text": "On average about 1 week. Larger projects can take up to 2 weeks."
+    },
+    {
+      "tag": "h3",
+      "text": "Is the quote free?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. We come to your home, look at the room and give you a free quote with no obligation."
+    },
+    {
+      "tag": "h3",
+      "text": "How do I pay?"
+    },
+    {
+      "tag": "p",
+      "text": "In two stages: 50% and 50%."
+    },
+    {
+      "tag": "h3",
+      "text": "Is your work guaranteed?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes, we give a 12-month guarantee on our labour, and we are insured with Covea Insurance for £1,000,000."
+    },
+    {
+      "tag": "h3",
+      "text": "Do you do the gas and electrics?"
+    },
+    {
+      "tag": "p",
+      "text": "Gas and electrical work is done by certified specialists."
+    },
+    {
+      "tag": "h3",
+      "text": "Tiles or UPVC panels, which is better?"
+    },
+    {
+      "tag": "p",
+      "text": "Tiles give the classic look. UPVC panels are faster to fit and have no grout to clean. We fit both and can talk you through it on the home visit."
     },
     {
       "tag": "h2",
