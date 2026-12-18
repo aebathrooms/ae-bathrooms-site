@@ -7,6 +7,10 @@
       "text": "Bathroom and Kitchen Advice for Bolton and Manchester"
     },
     {
+      "tag": "h2",
+      "text": "Bathrooms"
+    },
+    {
       "tag": "h3",
       "text": "UPVC Panels or Tiles for Your Bathroom? A Simple Guide"
     },
@@ -32,6 +36,18 @@
     },
     {
       "tag": "h3",
+      "text": "How to Prepare for a New Bathroom"
+    },
+    {
+      "tag": "p",
+      "text": "A simple checklist to prepare your Bolton or Manchester home for a new bathroom, so the job runs smoothly."
+    },
+    {
+      "tag": "h2",
+      "text": "Kitchens"
+    },
+    {
+      "tag": "h3",
       "text": "Fitting a Howdens or Wren Kitchen: What to Know"
     },
     {
@@ -47,12 +63,8 @@
       "text": "A simple checklist to prepare your Bolton or Manchester home for a new kitchen fitting, so the job runs smoothly."
     },
     {
-      "tag": "h3",
-      "text": "How to Prepare for a New Bathroom"
-    },
-    {
-      "tag": "p",
-      "text": "A simple checklist to prepare your Bolton or Manchester home for a new bathroom, so the job runs smoothly."
+      "tag": "h2",
+      "text": "Choosing a fitter"
     },
     {
       "tag": "h3",
