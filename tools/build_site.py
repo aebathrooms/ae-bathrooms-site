@@ -72,7 +72,7 @@ def shell(slug, c, main, head):
 <a class="skip" href="#content">Skip to content</a>
 <header class="mast">
 <div class="wide mast-inner">
-<a class="brand" href="/" aria-label="AE Bathrooms and Kitchens home"><img src="/assets/media/logo.webp" width="480" height="480" alt="AE Bathrooms &amp; Kitchens"></a>
+<a class="brand" href="/" aria-label="AE Bathrooms and Kitchens home"><img src="/assets/media/logo.webp" width="1254" height="1254" alt="AE Bathrooms &amp; Kitchens"><span class="brand-name" aria-hidden="true">Bathrooms <span>&amp; Kitchens</span><small>Fitters Ltd</small></span></a>
 <nav id="site-nav" aria-label="Main">{nav(LINKS)}<div class="extra-nav">{nav(EXTRA)}</div></nav>
 <a class="phone" href="tel:{c['tel']}">{c['local']}</a>
 <a class="button visit" href="{url}">Request a free visit<span aria-hidden="true">→</span></a>
