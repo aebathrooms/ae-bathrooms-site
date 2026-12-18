@@ -38,6 +38,7 @@ def contact(site):
 
 def intent(slug):
     if slug=='bathroom-and-kitchen-renovation-bolton': return 'both'
+    if 'bathroom' in slug and 'kitchen' in slug: return ''
     if 'kitchen' in slug or 'howdens' in slug: return 'kitchen'
     if 'bathroom' in slug or 'shower' in slug or 'upvc' in slug: return 'bathroom'
     return ''
