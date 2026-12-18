@@ -3,26 +3,32 @@
   "description": "Simple ways to avoid waste and extra cost when planning a new bathroom or kitchen in Bolton and Manchester. Plain advice, no prices.",
   "items": [
     {
+      "key": "h1-saving-tips-for-your-bathroom-and",
       "tag": "h1",
       "text": "Saving Tips for Your Bathroom and Kitchen"
     },
     {
+      "key": "p-simple-general-tips-to-avoid-waste",
       "tag": "p",
       "text": "Simple, general tips to avoid waste and surprises when planning a new bathroom or kitchen in Bolton and Manchester. We do not quote prices here: prices depend on the job, and we give a free quote after a home visit."
     },
     {
+      "key": "h2-bathroom-saving-tips",
       "tag": "h2",
       "text": "Bathroom saving tips"
     },
     {
+      "key": "h2-kitchen-saving-tips",
       "tag": "h2",
       "text": "Kitchen saving tips"
     },
     {
+      "key": "h2-free-quote-with-home-visit-in-bolt",
       "tag": "h2",
       "text": "Free quote with home visit in Bolton and Manchester"
     },
     {
+      "key": "p-we-visit-your-home-measure-the-job",
       "tag": "p",
       "text": "We visit your home, measure the job and give you a free quote, with no obligation. Call or WhatsApp us on 07707 768330."
     }

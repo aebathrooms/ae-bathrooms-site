@@ -3,118 +3,147 @@
   "description": "Questions to ask when a fitter visits your Bolton or Manchester home to quote for a new bathroom or kitchen.",
   "items": [
     {
+      "key": "h1-what-to-ask-at-a-free-home-visit",
       "tag": "h1",
       "text": "What to Ask at a Free Home Visit"
     },
     {
+      "key": "p-a-free-home-visit-is-your-chance-t",
       "tag": "p",
       "text": "A free home visit is your chance to see how a fitter works. Here are questions worth asking, whether you are in Bolton, Manchester or the areas in between."
     },
     {
+      "key": "h2-about-the-job",
       "tag": "h2",
       "text": "About the job"
     },
     {
+      "key": "li-what-exactly-is-included-in-the-qu",
       "tag": "li",
       "text": "What exactly is included in the quote?"
     },
     {
+      "key": "li-what-is-not-included",
       "tag": "li",
       "text": "What is not included?"
     },
     {
+      "key": "li-how-long-will-the-work-take-and-wh",
       "tag": "li",
       "text": "How long will the work take, and when could it start?"
     },
     {
+      "key": "li-what-happens-to-the-old-bathroom-o",
       "tag": "li",
       "text": "What happens to the old bathroom or kitchen?"
     },
     {
+      "key": "h2-about-money",
       "tag": "h2",
       "text": "About money"
     },
     {
+      "key": "li-how-and-when-do-i-pay",
       "tag": "li",
       "text": "How and when do I pay?"
     },
     {
+      "key": "li-what-happens-if-i-change-something",
       "tag": "li",
       "text": "What happens if I change something during the job?"
     },
     {
+      "key": "h2-about-the-company",
       "tag": "h2",
       "text": "About the company"
     },
     {
+      "key": "li-are-you-insured-and-until-when",
       "tag": "li",
       "text": "Are you insured, and until when?"
     },
     {
+      "key": "li-what-guarantee-do-i-get",
       "tag": "li",
       "text": "What guarantee do I get?"
     },
     {
+      "key": "li-can-i-see-examples-of-your-work",
       "tag": "li",
       "text": "Can I see examples of your work?"
     },
     {
+      "key": "h2-have-ready",
       "tag": "h2",
       "text": "Have ready"
     },
     {
+      "key": "li-photos-or-a-rough-sketch-of-what-y",
       "tag": "li",
       "text": "Photos or a rough sketch of what you want"
     },
     {
+      "key": "li-the-brand-and-model-of-any-kitchen",
       "tag": "li",
       "text": "The brand and model of any kitchen or suite you have already bought"
     },
     {
+      "key": "li-a-list-of-must-haves",
       "tag": "li",
       "text": "A list of must-haves"
     },
     {
+      "key": "h2-with-us",
       "tag": "h2",
       "text": "With us"
     },
     {
+      "key": "p-the-visit-and-quote-are-free-with",
       "tag": "p",
       "text": "The visit and quote are free, with no obligation. Call or WhatsApp 07707 768330 to book. Our payment is in two easy stages as the work progresses."
     },
     {
+      "key": "h2-what-the-visit-is",
       "tag": "h2",
       "text": "What the visit is"
     },
     {
+      "key": "p-we-visit-your-home-measure-the-job",
       "tag": "p",
       "text": "We visit your home, measure the job and give you a free quote with no obligation. You can ask us anything."
     },
     {
+      "key": "h2-questions-about-living-at-home",
       "tag": "h2",
       "text": "Questions about living at home"
     },
     {
+      "key": "li-can-i-stay-at-home-yes",
       "tag": "li",
       "text": "Can I stay at home? Yes."
     },
     {
+      "key": "li-what-about-the-toilet-if-you-have",
       "tag": "li",
       "text": "What about the toilet? If you have no other toilet, we refit yours every evening."
     },
     {
+      "key": "li-who-takes-away-the-waste-we-hire-a",
       "tag": "li",
       "text": "Who takes away the waste? We hire a skip."
     },
     {
+      "key": "h2-read-more",
       "tag": "h2",
       "text": "Read more"
     },
     {
+      "key": "h2-free-quote-with-home-visit-in-bolt",
       "tag": "h2",
       "text": "Free quote with home visit in Bolton and Manchester"
     },
     {
+      "key": "p-we-visit-your-home-measure-the-job-2",
       "tag": "p",
       "text": "We visit your home, measure the job and give you a free quote, with no obligation. Call or WhatsApp us on 07707 768330."
     }

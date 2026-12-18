@@ -3,110 +3,137 @@
   "description": "UPVC wall panels or tiles in your Bolton or Manchester bathroom? A plain guide to how they differ and what to think about before you choose.",
   "items": [
     {
+      "key": "h1-upvc-panels-or-tiles-for-your-bath",
       "tag": "h1",
       "text": "UPVC Panels or Tiles for Your Bathroom?"
     },
     {
+      "key": "p-if-you-are-planning-a-new-bathroom",
       "tag": "p",
       "text": "If you are planning a new bathroom in Bolton or Manchester, one of the first choices is what goes on the walls: waterproof UPVC panels or tiles. Both can look good. They work in different ways, so it helps to know the difference before you decide."
     },
     {
+      "key": "h2-waterproof-upvc-panels",
       "tag": "h2",
       "text": "Waterproof UPVC panels"
     },
     {
+      "key": "li-large-panels-fixed-to-the-wall-so",
       "tag": "li",
       "text": "Large panels fixed to the wall, so there is no tile fixing and no grouting."
     },
     {
+      "key": "li-fewer-joints-than-a-tiled-wall",
       "tag": "li",
       "text": "Fewer joints than a tiled wall."
     },
     {
+      "key": "li-often-chosen-when-you-want-the-job",
       "tag": "li",
       "text": "Often chosen when you want the job finished quickly with less mess."
     },
     {
+      "key": "h2-tiles",
       "tag": "h2",
       "text": "Tiles"
     },
     {
+      "key": "li-a-very-wide-choice-of-colours-size",
       "tag": "li",
       "text": "A very wide choice of colours, sizes and patterns."
     },
     {
+      "key": "li-tiles-need-grouting-and-the-grout",
       "tag": "li",
       "text": "Tiles need grouting, and the grout is part of how the finished wall looks."
     },
     {
+      "key": "li-a-tiled-bathroom-needs-proper-wate",
       "tag": "li",
       "text": "A tiled bathroom needs proper waterproofing behind the tiles, especially in the shower area."
     },
     {
+      "key": "h2-questions-to-ask-yourself",
       "tag": "h2",
       "text": "Questions to ask yourself"
     },
     {
+      "key": "li-what-look-do-you-want-clean-and-si",
       "tag": "li",
       "text": "What look do you want: clean and simple, or a feature wall with a pattern?"
     },
     {
+      "key": "li-how-quickly-do-you-need-the-bathro",
       "tag": "li",
       "text": "How quickly do you need the bathroom back in use?"
     },
     {
+      "key": "li-who-will-clean-it-and-how-much-tim",
       "tag": "li",
       "text": "Who will clean it, and how much time do you want to spend on it?"
     },
     {
+      "key": "h2-what-we-fit",
       "tag": "h2",
       "text": "What we fit"
     },
     {
+      "key": "p-we-fit-both-waterproof-upvc-panel",
       "tag": "p",
       "text": "We fit both waterproof UPVC panel bathrooms and tiled bathrooms in Bolton and Manchester, and we waterproof (tank) the bathroom before tiling. Not sure which is right for you? We can talk it through at your free home visit."
     },
     {
+      "key": "h2-which-is-easier-to-keep-clean",
       "tag": "h2",
       "text": "Which is easier to keep clean?"
     },
     {
+      "key": "p-upvc-panels-have-very-few-joints-s",
       "tag": "p",
       "text": "UPVC panels have very few joints, so you can wipe them clean. Tiles have grout lines, which need a little more cleaning and sometimes new sealant over the years."
     },
     {
+      "key": "h2-how-long-does-each-take",
       "tag": "h2",
       "text": "How long does each take?"
     },
     {
+      "key": "p-a-upvc-panel-bathroom-usually-take",
       "tag": "p",
       "text": "A UPVC panel bathroom usually takes 4 to 5 working days. A tiled bathroom takes about 5 working days on average. Larger or more complex projects take a little longer."
     },
     {
+      "key": "h2-can-panels-go-over-old-tiles",
       "tag": "h2",
       "text": "Can panels go over old tiles?"
     },
     {
+      "key": "p-sometimes-yes-if-the-old-tiles-are",
       "tag": "p",
       "text": "Sometimes, yes. If the old tiles are in good condition and the wall is a good base, panels can go over them, if you choose that. It can save labour and materials. We check the wall at the free home visit."
     },
     {
+      "key": "h2-look-and-choice",
       "tag": "h2",
       "text": "Look and choice"
     },
     {
+      "key": "p-tiles-give-you-a-huge-choice-of-si",
       "tag": "p",
       "text": "Tiles give you a huge choice of sizes, colours and patterns, and a classic made-to-measure look. Panels come in several finishes and give a smooth, clean look with fewer lines."
     },
     {
+      "key": "h2-not-sure-which-to-choose",
       "tag": "h2",
       "text": "Not sure which to choose?"
     },
     {
+      "key": "h2-free-quote-with-home-visit-in-bolt",
       "tag": "h2",
       "text": "Free quote with home visit in Bolton and Manchester"
     },
     {
+      "key": "p-we-visit-your-home-measure-the-job",
       "tag": "p",
       "text": "We visit your home, measure the job and give you a free quote, with no obligation. Call or WhatsApp us on 07707 768330."
     }

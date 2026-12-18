@@ -3,94 +3,117 @@
   "description": "A simple checklist to prepare your Bolton or Manchester home for a new bathroom, so the job runs smoothly.",
   "items": [
     {
+      "key": "h1-how-to-prepare-for-a-new-bathroom",
       "tag": "h1",
       "text": "How to Prepare for a New Bathroom"
     },
     {
+      "key": "p-a-new-bathroom-is-a-big-change-for",
       "tag": "p",
       "text": "A new bathroom is a big change for a home, especially if it is your only bathroom. A bit of planning helps."
     },
     {
+      "key": "h2-before-the-start",
       "tag": "h2",
       "text": "Before the start"
     },
     {
+      "key": "li-plan-where-the-family-will-wash-wh",
       "tag": "li",
       "text": "Plan where the family will wash while the bathroom is out of use."
     },
     {
+      "key": "li-choose-your-suite-taps-and-finishe",
       "tag": "li",
       "text": "Choose your suite, taps and finishes before the work starts."
     },
     {
+      "key": "li-clear-the-room-of-personal-items-a",
       "tag": "li",
       "text": "Clear the room of personal items and towels."
     },
     {
+      "key": "li-think-about-access-can-the-fitters",
       "tag": "li",
       "text": "Think about access: can the fitters reach the room easily?"
     },
     {
+      "key": "h2-decide-the-layout",
       "tag": "h2",
       "text": "Decide the layout"
     },
     {
+      "key": "p-moving-a-bath-toilet-or-basin-is-p",
       "tag": "p",
       "text": "Moving a bath, toilet or basin is part of a bathroom redesign. Moving things can change the work needed, so it is best to decide early and tell your fitter at the free home visit."
     },
     {
+      "key": "h2-choose-the-wall-finish",
       "tag": "h2",
       "text": "Choose the wall finish"
     },
     {
+      "key": "h2-what-we-do",
       "tag": "h2",
       "text": "What we do"
     },
     {
+      "key": "p-we-redesign-bathrooms-move-and-rem",
       "tag": "p",
       "text": "We redesign bathrooms, move and remove bathroom parts, tile, and fit baths, showers, toilets, basins, vanity units, heated towel rails, cabinets and mirrors in Bolton and Manchester."
     },
     {
+      "key": "h2-the-toilet",
       "tag": "h2",
       "text": "The toilet"
     },
     {
+      "key": "p-if-you-do-not-have-another-toilet",
       "tag": "p",
       "text": "If you do not have another toilet in the house, we refit your toilet every evening, so you can use it overnight."
     },
     {
+      "key": "h2-where-will-you-wash",
       "tag": "h2",
       "text": "Where will you wash?"
     },
     {
+      "key": "p-the-bath-and-shower-will-be-out-of",
       "tag": "p",
       "text": "The bath and shower will be out of use while we work, so plan where to wash. You can stay at home during the work."
     },
     {
+      "key": "h2-clear-the-room",
       "tag": "h2",
       "text": "Clear the room"
     },
     {
+      "key": "p-take-out-towels-toiletries-cabinet",
       "tag": "p",
       "text": "Take out towels, toiletries, cabinets and anything personal. Take fragile items away from nearby rooms, as there will be dust."
     },
     {
+      "key": "h2-access-and-waste",
       "tag": "h2",
       "text": "Access and waste"
     },
     {
+      "key": "p-we-hire-a-skip-for-the-waste-a-cle",
       "tag": "p",
       "text": "We hire a skip for the waste. A clear path from the front door to the bathroom helps, and so does space for the skip and deliveries."
     },
     {
+      "key": "h2-read-more",
       "tag": "h2",
       "text": "Read more"
     },
     {
+      "key": "h2-free-quote-with-home-visit-in-bolt",
       "tag": "h2",
       "text": "Free quote with home visit in Bolton and Manchester"
     },
     {
+      "key": "p-we-visit-your-home-measure-the-job",
       "tag": "p",
       "text": "We visit your home, measure the job and give you a free quote, with no obligation. Call or WhatsApp us on 07707 768330."
     }

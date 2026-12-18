@@ -3,42 +3,52 @@
   "description": "Call 07707 768330 or email for a free quote with home visit. Open every day 8:00 to 18:00.",
   "items": [
     {
+      "key": "h1-contact",
       "tag": "h1",
       "text": "Contact"
     },
     {
+      "key": "p-call-whatsapp-or-send-the-form-we",
       "tag": "p",
       "text": "Call, WhatsApp or send the form. We will arrange a free home visit and quote."
     },
     {
+      "key": "h2-contact-details",
       "tag": "h2",
       "text": "Contact details"
     },
     {
+      "key": "h2-how-it-works",
       "tag": "h2",
       "text": "How it works"
     },
     {
+      "key": "li-send-the-form-call-or-whatsapp-us",
       "tag": "li",
       "text": "Send the form, call or WhatsApp us."
     },
     {
+      "key": "li-we-arrange-a-free-home-visit",
       "tag": "li",
       "text": "We arrange a free home visit."
     },
     {
+      "key": "li-we-measure-the-job-and-give-you-a",
       "tag": "li",
       "text": "We measure the job and give you a free quote, with no obligation."
     },
     {
+      "key": "h2-where-we-work",
       "tag": "h2",
       "text": "Where we work"
     },
     {
+      "key": "h2-ask-for-a-free-home-visit",
       "tag": "h2",
       "text": "Ask for a free home visit"
     },
     {
+      "key": "p-fill-in-the-form-and-we-will-conta",
       "tag": "p",
       "text": "Fill in the form and we will contact you to arrange your free home visit and quote. Or call or WhatsApp us."
     }

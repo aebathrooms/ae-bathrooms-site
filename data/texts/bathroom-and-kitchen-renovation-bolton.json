@@ -3,286 +3,362 @@
   "description": "Need both a bathroom and a kitchen done in Bolton and Manchester? AE Bathrooms and Kitchens Fitters Ltd fits both. Free quote with home visit.",
   "items": [
     {
+      "key": "h1-bathroom-and-kitchen-together-in-b",
       "tag": "h1",
       "text": "Bathroom and Kitchen Together in Bolton and Manchester"
     },
     {
+      "key": "p-plan-both-rooms-in-one-home-visit",
+      "tag": "p",
+      "text": "Plan both rooms in one home visit. Adrian will measure up, discuss the order of work and give you a combined quote."
+    },
+    {
+      "key": "p-we-fit-both-bathrooms-and-kitchens",
       "tag": "p",
       "text": "We fit both bathrooms and kitchens, so one Bolton company can look after both rooms. We visit your home and give you a free quote, with no obligation. Every job comes with a 12 months guarantee on our labour, and we are insured with Covea Insurance (£1,000,000)."
     },
     {
+      "key": "h2-what-is-included",
       "tag": "h2",
       "text": "What is included"
     },
     {
+      "key": "li-old-bathroom-out",
       "tag": "li",
       "text": "Old bathroom out"
     },
     {
+      "key": "li-all-plumbing-work",
       "tag": "li",
       "text": "All plumbing work"
     },
     {
+      "key": "li-waterproofing-tanking",
       "tag": "li",
       "text": "Waterproofing (tanking)"
     },
     {
+      "key": "li-tiles-or-upvc-panels",
       "tag": "li",
       "text": "Tiles or UPVC panels"
     },
     {
+      "key": "li-bath-or-shower",
       "tag": "li",
       "text": "Bath or shower"
     },
     {
+      "key": "li-toilet-basin-and-radiator",
       "tag": "li",
       "text": "Toilet, basin and radiator"
     },
     {
+      "key": "li-old-kitchen-out",
       "tag": "li",
       "text": "Old kitchen out"
     },
     {
+      "key": "li-all-plumbing-work-2",
       "tag": "li",
       "text": "All plumbing work"
     },
     {
+      "key": "li-base-wall-and-tall-units",
       "tag": "li",
       "text": "Base, wall and tall units"
     },
     {
+      "key": "li-laminate-and-wooden-worktops",
       "tag": "li",
       "text": "Laminate and wooden worktops"
     },
     {
+      "key": "li-sink-taps-and-appliances",
       "tag": "li",
       "text": "Sink, taps and appliances"
     },
     {
+      "key": "li-tiling-and-splashbacks",
       "tag": "li",
       "text": "Tiling and splashbacks"
     },
     {
+      "key": "li-preparation-in-both-rooms",
       "tag": "li",
       "text": "Preparation in both rooms"
     },
     {
+      "key": "li-plasterboard-and-plastering",
       "tag": "li",
       "text": "Plasterboard and plastering"
     },
     {
+      "key": "li-vinyl-lvt-or-tiled-floors",
       "tag": "li",
       "text": "Vinyl (LVT) or tiled floors"
     },
     {
+      "key": "li-ceiling-spotlights",
       "tag": "li",
       "text": "Ceiling spotlights*"
     },
     {
+      "key": "li-painting",
       "tag": "li",
       "text": "Painting"
     },
     {
+      "key": "li-removing-walls-for-open-plan-kitch",
       "tag": "li",
       "text": "Removing walls for open-plan kitchens"
     },
     {
+      "key": "li-planning-both-rooms-with-you",
       "tag": "li",
       "text": "Planning both rooms with you"
     },
     {
+      "key": "li-building-materials-with-receipts",
       "tag": "li",
       "text": "Building materials, with receipts"
     },
     {
+      "key": "li-skip-for-the-waste",
       "tag": "li",
       "text": "Skip for the waste"
     },
     {
+      "key": "li-gas-and-electrics-through-certifie",
       "tag": "li",
       "text": "Gas and electrics through certified specialists*"
     },
     {
+      "key": "li-silicone-and-cleaning",
       "tag": "li",
       "text": "Silicone and cleaning"
     },
     {
+      "key": "p-gas-and-electrical-work-is-done-by",
       "tag": "p",
       "text": "* Gas and electrical work is done by certified specialists. Granite and quartz worktops are made and fitted by a specialist company."
     },
     {
+      "key": "h2-why-do-both-together",
       "tag": "h2",
       "text": "Why do both together?"
     },
     {
+      "key": "h3-your-new-bathroom",
       "tag": "h3",
       "text": "Your new bathroom"
     },
     {
+      "key": "p-tiled-or-with-upvc-panels",
       "tag": "p",
       "text": "Tiled or with UPVC panels"
     },
     {
+      "key": "li-one-home-visit-for-both-rooms",
       "tag": "li",
       "text": "One home visit for both rooms"
     },
     {
+      "key": "li-one-quote-for-the-whole-job",
       "tag": "li",
       "text": "One quote for the whole job"
     },
     {
+      "key": "li-one-person-to-call-adrian",
       "tag": "li",
       "text": "One person to call: Adrian"
     },
     {
+      "key": "h3-your-new-kitchen",
       "tag": "h3",
       "text": "Your new kitchen"
     },
     {
+      "key": "p-howdens-wren-or-another-supplier",
       "tag": "p",
       "text": "Howdens, Wren or another supplier"
     },
     {
+      "key": "li-the-same-team-in-both-rooms",
       "tag": "li",
       "text": "The same team in both rooms"
     },
     {
+      "key": "li-one-plan-no-waiting-for-another-fi",
       "tag": "li",
       "text": "One plan, no waiting for another firm"
     },
     {
+      "key": "li-the-same-12-month-labour-guarantee",
       "tag": "li",
       "text": "The same 12-month labour guarantee"
     },
     {
+      "key": "h2-both-rooms-step-by-step",
       "tag": "h2",
       "text": "Both rooms, step by step*"
     },
     {
+      "key": "p-on-average-each-room-takes-about-1",
       "tag": "p",
       "text": "* On average each room takes about 1 week. More complex projects take longer, and simpler ones can take less."
     },
     {
+      "key": "h2-materials-and-waste",
       "tag": "h2",
       "text": "Materials and waste"
     },
     {
+      "key": "p-we-work-with-clifton-trade-bathroo",
       "tag": "p",
       "text": "We work with Clifton Trade Bathrooms Bolton (Unit 2, Pullman Court, Lever St, Bolton BL2 1HL). Prefer your own supplier? No problem."
     },
     {
+      "key": "p-we-work-with-howdens-howdens-sells",
       "tag": "p",
       "text": "We work with Howdens. Howdens sells to the trade only, so you can buy your kitchen from them through our trade account. Prefer another supplier? No problem."
     },
     {
+      "key": "p-we-buy-what-is-needed-for-the-prep",
       "tag": "p",
       "text": "We buy what is needed for the preparation and you can see the receipts. We hire a skip, or you can hire your own if you prefer."
     },
     {
+      "key": "h2-how-it-works",
       "tag": "h2",
       "text": "How it works"
     },
     {
+      "key": "p-call-whatsapp-or-email-us",
       "tag": "p",
       "text": "Call, WhatsApp or email us."
     },
     {
+      "key": "p-usually-within-a-few-days-of-your",
       "tag": "p",
       "text": "Usually within a few days of your call, with a quote and no obligation."
     },
     {
+      "key": "p-simple-fair-payment-as-the-work-pr",
       "tag": "p",
       "text": "Simple, fair payment as the work progresses, in two easy stages."
     },
     {
+      "key": "p-12-months-guarantee-on-our-labour",
       "tag": "p",
       "text": "12 months guarantee on our labour."
     },
     {
+      "key": "h3-you-deal-with-adrian-directly",
       "tag": "h3",
       "text": "You deal with Adrian directly"
     },
     {
+      "key": "p-no-call-centre-and-no-salesman-adr",
       "tag": "p",
       "text": "No call centre and no salesman. Adrian Ivanov comes to see both rooms, gives you the quote and answers the phone. Each room usually takes about 1 week, larger ones can take up to 2 weeks. Gas and electrical work is done by certified specialists."
     },
     {
+      "key": "h2-why-choose-ae-bathrooms-and-kitche",
       "tag": "h2",
       "text": "Why choose AE Bathrooms and Kitchens Fitters in Bolton and Manchester"
     },
     {
+      "key": "li-free-quote-with-home-visit-no-obli",
       "tag": "li",
       "text": "Free quote with home visit, no obligation"
     },
     {
+      "key": "li-12-months-guarantee-on-our-labour",
       "tag": "li",
       "text": "12 months guarantee on our labour"
     },
     {
+      "key": "li-insured-with-covea-insurance-1-000",
       "tag": "li",
       "text": "Insured with Covea Insurance, £1,000,000, valid until 23 October 2027"
     },
     {
+      "key": "li-working-since-2019-run-by-adrian-i",
       "tag": "li",
       "text": "Working since 2019, run by Adrian Ivanov"
     },
     {
+      "key": "li-open-every-day-8-00-to-18-00",
       "tag": "li",
       "text": "Open every day, 8:00 to 18:00"
     },
     {
+      "key": "h2-common-questions",
       "tag": "h2",
       "text": "Common questions"
     },
     {
+      "key": "h3-how-long-do-both-rooms-take",
       "tag": "h3",
       "text": "How long do both rooms take?"
     },
     {
+      "key": "p-on-average-each-room-takes-about-1-2",
       "tag": "p",
       "text": "On average each room takes about 1 week. Larger projects can take longer."
     },
     {
+      "key": "h3-can-i-use-my-kitchen-while-you-wor",
       "tag": "h3",
       "text": "Can I use my kitchen while you work?"
     },
     {
+      "key": "p-no-the-kitchen-cannot-be-used-whil",
       "tag": "p",
       "text": "No. The kitchen cannot be used while we are working on it."
     },
     {
+      "key": "h3-how-do-i-pay",
       "tag": "h3",
       "text": "How do I pay?"
     },
     {
+      "key": "p-in-two-stages-the-first-50-once-yo",
       "tag": "p",
       "text": "In two stages. The first 50% once you can see clear progress and we have bought the building materials, and the other 50% when the work is finished."
     },
     {
+      "key": "h3-can-i-choose-my-own-bathroom-and-k",
       "tag": "h3",
       "text": "Can I choose my own bathroom and kitchen?"
     },
     {
+      "key": "p-yes-we-work-with-clifton-trade-bat",
       "tag": "p",
       "text": "Yes. We work with Clifton Trade Bathrooms and Howdens, and you are welcome to use another supplier."
     },
     {
+      "key": "h3-do-you-do-the-gas-and-electrics",
       "tag": "h3",
       "text": "Do you do the gas and electrics?"
     },
     {
+      "key": "p-gas-and-electrical-work-is-done-by-2",
       "tag": "p",
       "text": "Gas and electrical work is done by certified specialists."
     },
     {
+      "key": "h3-is-your-work-guaranteed",
       "tag": "h3",
       "text": "Is your work guaranteed?"
     },
     {
+      "key": "p-yes-we-give-a-12-month-guarantee-o",
       "tag": "p",
       "text": "Yes, we give a 12-month guarantee on our labour, and we are insured with Covea Insurance for £1,000,000."
     },
     {
+      "key": "h2-recent-bathrooms-and-kitchens",
       "tag": "h2",
       "text": "Recent bathrooms and kitchens"
     }
