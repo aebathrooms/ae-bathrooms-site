@@ -3,118 +3,147 @@
   "description": "Buying a Howdens or Wren kitchen in Bolton or Manchester? What fitting involves and what to sort out before the fitter arrives.",
   "items": [
     {
+      "key": "h1-fitting-a-howdens-or-wren-kitchen",
       "tag": "h1",
       "text": "Fitting a Howdens or Wren Kitchen: What to Know"
     },
     {
+      "key": "p-many-people-choose-a-ready-made-ki",
       "tag": "p",
       "text": "Many people choose a ready-made kitchen from a supplier such as Howdens or Wren and then look for a fitter. Here is how it usually works from the fitter's side."
     },
     {
+      "key": "h2-the-drawing",
       "tag": "h2",
       "text": "The drawing"
     },
     {
+      "key": "p-a-ready-made-kitchen-is-fitted-fro",
       "tag": "p",
       "text": "A ready-made kitchen is fitted from a drawing. The drawing shows where each unit goes, so the fitting is a clean installation from a plan. Howdens offers its own design service and a trade discount on units. The terms are set by Howdens, so please check them with Howdens."
     },
     {
+      "key": "h2-what-fitting-includes",
       "tag": "h2",
       "text": "What fitting includes"
     },
     {
+      "key": "li-removing-your-old-kitchen",
       "tag": "li",
       "text": "Removing your old kitchen"
     },
     {
+      "key": "li-fitting-the-units-cabinets",
       "tag": "li",
       "text": "Fitting the units (cabinets)"
     },
     {
+      "key": "li-fitting-the-worktops",
       "tag": "li",
       "text": "Fitting the worktops"
     },
     {
+      "key": "li-fitting-the-appliances",
       "tag": "li",
       "text": "Fitting the appliances"
     },
     {
+      "key": "h2-before-the-fitter-arrives",
       "tag": "h2",
       "text": "Before the fitter arrives"
     },
     {
+      "key": "li-check-the-delivery-are-all-units-d",
       "tag": "li",
       "text": "Check the delivery: are all units, doors and worktops there?"
     },
     {
+      "key": "li-check-the-drawing-matches-your-roo",
       "tag": "li",
       "text": "Check the drawing matches your room."
     },
     {
+      "key": "li-decide-where-appliances-will-go",
       "tag": "li",
       "text": "Decide where appliances will go."
     },
     {
+      "key": "h2-what-we-do",
       "tag": "h2",
       "text": "What we do"
     },
     {
+      "key": "p-we-fit-ready-made-howdens-and-wren",
       "tag": "p",
       "text": "We fit ready-made Howdens and Wren kitchens in Bolton and Manchester. Our labour comes with a 12 months guarantee, and the home visit and quote are free."
     },
     {
+      "key": "p-howdens-and-wren-are-trademarks-of",
       "tag": "p",
       "text": "Howdens and Wren are trademarks of their owners."
     },
     {
+      "key": "h2-howdens-through-our-trade-account",
       "tag": "h2",
       "text": "Howdens through our trade account"
     },
     {
+      "key": "h2-wren-kitchens",
       "tag": "h2",
       "text": "Wren kitchens"
     },
     {
+      "key": "h2-compare-more-than-the-name",
       "tag": "h2",
       "text": "Compare more than the name"
     },
     {
+      "key": "li-the-style-of-the-doors-and-the-fin",
       "tag": "li",
       "text": "The style of the doors and the finish."
     },
     {
+      "key": "li-what-is-included-units-worktops-ha",
       "tag": "li",
       "text": "What is included: units, worktops, handles, appliances."
     },
     {
+      "key": "li-how-and-when-it-is-delivered",
       "tag": "li",
       "text": "How and when it is delivered."
     },
     {
+      "key": "li-who-fits-it-and-what-the-fitting-i",
       "tag": "li",
       "text": "Who fits it, and what the fitting includes."
     },
     {
+      "key": "h2-check-the-delivery",
       "tag": "h2",
       "text": "Check the delivery"
     },
     {
+      "key": "p-when-the-kitchen-arrives-check-eve",
       "tag": "p",
       "text": "When the kitchen arrives, check every box against the list before the fitting starts. This way any damaged or missing part is found early."
     },
     {
+      "key": "h2-measure-before-you-order",
       "tag": "h2",
       "text": "Measure before you order"
     },
     {
+      "key": "p-your-fitter-should-measure-the-roo",
       "tag": "p",
       "text": "Your fitter should measure the room before you place the order. At our free home visit we measure the kitchen and talk about your plans, so the units fit the room."
     },
     {
+      "key": "h2-free-quote-with-home-visit-in-bolt",
       "tag": "h2",
       "text": "Free quote with home visit in Bolton and Manchester"
     },
     {
+      "key": "p-we-visit-your-home-measure-the-job",
       "tag": "p",
       "text": "We visit your home, measure the job and give you a free quote, with no obligation. Call or WhatsApp us on 07707 768330."
     }

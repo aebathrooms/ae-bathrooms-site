@@ -3,70 +3,87 @@
   "description": "Wet room or walk-in shower for your Bolton or Manchester bathroom? A plain guide to the difference and what to think about.",
   "items": [
     {
+      "key": "h1-wet-room-or-walk-in-shower",
       "tag": "h1",
       "text": "Wet Room or Walk-In Shower?"
     },
     {
+      "key": "p-the-two-are-often-mixed-up-here-is",
       "tag": "p",
       "text": "The two are often mixed up. Here is a simple way to tell them apart."
     },
     {
+      "key": "h2-wet-room",
       "tag": "h2",
       "text": "Wet room"
     },
     {
+      "key": "p-a-wet-room-has-a-fully-waterproofe",
       "tag": "p",
       "text": "A wet room has a fully waterproofed floor and walls, and the floor slopes to a drain. There is no shower tray. Because the whole room is built to get wet, good waterproofing is essential."
     },
     {
+      "key": "h2-walk-in-shower",
       "tag": "h2",
       "text": "Walk-in shower"
     },
     {
+      "key": "p-a-walk-in-shower-is-a-shower-area",
       "tag": "p",
       "text": "A walk-in shower is a shower area you step into without a door or with a simple glass screen. It can still use a shower tray or a level floor, so it does not have to be a full wet room."
     },
     {
+      "key": "h2-things-to-think-about",
       "tag": "h2",
       "text": "Things to think about"
     },
     {
+      "key": "li-the-size-and-shape-of-your-room",
       "tag": "li",
       "text": "The size and shape of your room."
     },
     {
+      "key": "li-who-will-use-it-now-and-in-the-fut",
       "tag": "li",
       "text": "Who will use it, now and in the future."
     },
     {
+      "key": "li-how-the-floor-will-drain",
       "tag": "li",
       "text": "How the floor will drain."
     },
     {
+      "key": "li-your-budget-for-the-whole-job-incl",
       "tag": "li",
       "text": "Your budget for the whole job, including waterproofing."
     },
     {
+      "key": "h2-what-we-fit",
       "tag": "h2",
       "text": "What we fit"
     },
     {
+      "key": "p-we-fit-wet-rooms-and-shower-rooms",
       "tag": "p",
       "text": "We fit wet rooms and shower rooms in Bolton and Manchester, including shower units and enclosures. Book a free home visit and we will look at your room together."
     },
     {
+      "key": "h2-waterproofing-comes-first",
       "tag": "h2",
       "text": "Waterproofing comes first"
     },
     {
+      "key": "h2-let-us-look-at-your-room",
       "tag": "h2",
       "text": "Let us look at your room"
     },
     {
+      "key": "h2-free-quote-with-home-visit-in-bolt",
       "tag": "h2",
       "text": "Free quote with home visit in Bolton and Manchester"
     },
     {
+      "key": "p-we-visit-your-home-measure-the-job",
       "tag": "p",
       "text": "We visit your home, measure the job and give you a free quote, with no obligation. Call or WhatsApp us on 07707 768330."
     }

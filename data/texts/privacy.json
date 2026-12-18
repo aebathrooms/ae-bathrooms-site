@@ -3,66 +3,82 @@
   "description": "Privacy policy of AE Bathrooms and Kitchens Fitters Ltd.",
   "items": [
     {
+      "key": "h1-privacy-policy",
       "tag": "h1",
       "text": "Privacy Policy"
     },
     {
+      "key": "h2-who-we-are",
       "tag": "h2",
       "text": "Who we are"
     },
     {
+      "key": "h2-what-we-collect",
       "tag": "h2",
       "text": "What we collect"
     },
     {
+      "key": "p-when-you-use-the-enquiry-form-we-c",
       "tag": "p",
       "text": "When you use the enquiry form we collect the details you type in: your name, phone number, email (optional), area, what you need (bathroom, kitchen or both) and your message. If you call, email or message us on WhatsApp, we see your phone number or email and what you tell us."
     },
     {
+      "key": "h2-why-we-use-it",
       "tag": "h2",
       "text": "Why we use it"
     },
     {
+      "key": "p-only-to-answer-your-enquiry-arrang",
       "tag": "p",
       "text": "Only to answer your enquiry, arrange a free home visit and quote, and, if you hire us, to carry out and manage the work. Our legal basis is your consent (the box on the form) and our legitimate interest in replying to people who contact us, and, if you hire us, performing our contract with you. We do not sell your data and we do not send marketing unless you ask for it."
     },
     {
+      "key": "h2-who-receives-it",
       "tag": "h2",
       "text": "Who receives it"
     },
     {
+      "key": "p-form-messages-are-sent-through-web",
       "tag": "p",
       "text": "Form messages are sent through Web3Forms, a form service, to our business email (Gmail, provided by Google). These providers process the data for us and may handle it outside the UK. WhatsApp is provided by Meta. We do not share your details with anyone else, except where the law requires it."
     },
     {
+      "key": "h2-how-long-we-keep-it",
       "tag": "h2",
       "text": "How long we keep it"
     },
     {
+      "key": "p-enquiries-that-do-not-lead-to-work",
       "tag": "p",
       "text": "Enquiries that do not lead to work: we delete them after 12 months. If you become a customer: we keep job records for as long as needed for our warranty (12 months on labour), accounts and legal duties, usually up to 6 years."
     },
     {
+      "key": "h2-your-rights",
       "tag": "h2",
       "text": "Your rights"
     },
     {
+      "key": "p-under-uk-gdpr-you-can-ask-to-see-y",
       "tag": "p",
       "text": "Under UK GDPR you can ask to see your data, correct it, delete it, limit or object to our use of it, and withdraw your consent at any time. Contact us using the details above. If you are not happy, you can complain to the Information Commissioner's Office (ico.org.uk, 0303 123 1113)."
     },
     {
+      "key": "h2-cookies",
       "tag": "h2",
       "text": "Cookies"
     },
     {
+      "key": "p-this-website-uses-cookies-to-make",
       "tag": "p",
       "text": "This website uses cookies to make it work, such as remembering your cookie choice. You can accept or reject non-essential cookies in the banner. We do not use advertising cookies. If you click Accept, we use Google Analytics to count visits and see which pages are used. It sets cookies and sends usage data to Google. If you click Reject, it does not load."
     },
     {
+      "key": "h2-changes",
       "tag": "h2",
       "text": "Changes"
     },
     {
+      "key": "p-we-may-update-this-policy-the-date",
       "tag": "p",
       "text": "We may update this policy. The date at the top shows the latest version."
     }

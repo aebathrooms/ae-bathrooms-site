@@ -3,122 +3,152 @@
   "description": "Answers about bathroom fitting in Bolton and Manchester: wet rooms, shower rooms, waterproofing, UPVC panels or tiles, baths, en suites and tiling.",
   "items": [
     {
+      "key": "h1-bathroom-faqs",
       "tag": "h1",
       "text": "Bathroom FAQs"
     },
     {
+      "key": "h3-do-you-fit-bathrooms-in-bolton-and",
       "tag": "h3",
       "text": "Do you fit bathrooms in Bolton and Manchester?"
     },
     {
+      "key": "p-yes-bathroom-fitting-is-one-of-our",
       "tag": "p",
       "text": "Yes. Bathroom fitting is one of our two main services, together with kitchen fitting."
     },
     {
+      "key": "h3-how-long-does-a-bathroom-fitting-t",
       "tag": "h3",
       "text": "How long does a bathroom fitting take?"
     },
     {
+      "key": "p-a-bathroom-usually-takes-about-5-w",
       "tag": "p",
       "text": "A bathroom usually takes about 5 working days on average. A UPVC panel bathroom usually takes 4 to 5 working days. More complex projects take a little longer, and simpler ones can take less."
     },
     {
+      "key": "h3-will-i-have-a-toilet-during-the-wo",
       "tag": "h3",
       "text": "Will I have a toilet during the work?"
     },
     {
+      "key": "p-if-you-do-not-have-another-toilet",
       "tag": "p",
       "text": "If you do not have another toilet in the house, we refit your toilet every evening, so you can use it overnight."
     },
     {
+      "key": "h3-can-i-stay-at-home-during-the-work",
       "tag": "h3",
       "text": "Can I stay at home during the work?"
     },
     {
+      "key": "p-yes-you-can-stay-at-home-while-we",
       "tag": "p",
       "text": "Yes. You can stay at home while we work."
     },
     {
+      "key": "h3-do-you-do-wet-rooms-and-shower-roo",
       "tag": "h3",
       "text": "Do you do wet rooms and shower rooms?"
     },
     {
+      "key": "p-yes-wet-rooms-and-shower-rooms-are",
       "tag": "p",
       "text": "Yes. Wet rooms and shower rooms are part of our bathroom work."
     },
     {
+      "key": "h3-what-is-the-difference-between-a-w",
       "tag": "h3",
       "text": "What is the difference between a wet room and a walk-in shower?"
     },
     {
+      "key": "h3-do-you-waterproof-the-bathroom",
       "tag": "h3",
       "text": "Do you waterproof the bathroom?"
     },
     {
+      "key": "p-yes-we-waterproof-tank-the-bathroo",
       "tag": "p",
       "text": "Yes, we waterproof (tank) the bathroom before tiling."
     },
     {
+      "key": "h3-waterproof-upvc-panels-or-tiles-wh",
       "tag": "h3",
       "text": "Waterproof UPVC panels or tiles: which is better?"
     },
     {
+      "key": "p-both-can-look-good-upvc-panels-hav",
       "tag": "p",
       "text": "Both can look good. UPVC panels have no tile fixing and no grouting, while tiles give a wider choice of looks and need grouting and waterproofing behind them. We fit both and can talk it through at your free home visit."
     },
     {
+      "key": "h3-can-upvc-panels-go-over-my-old-til",
       "tag": "h3",
       "text": "Can UPVC panels go over my old tiles?"
     },
     {
+      "key": "p-yes-they-can-if-the-base-is-good-t",
       "tag": "p",
       "text": "Yes, they can, if the base is good. This is the customer's choice, and it can save money on labour and materials."
     },
     {
+      "key": "h3-do-you-do-tiling",
       "tag": "h3",
       "text": "Do you do tiling?"
     },
     {
+      "key": "p-yes-bathroom-tiling-and-grouting-a",
       "tag": "p",
       "text": "Yes. Bathroom tiling and grouting are part of our bathroom work."
     },
     {
+      "key": "h3-do-you-fit-free-standing-baths",
       "tag": "h3",
       "text": "Do you fit free-standing baths?"
     },
     {
+      "key": "p-yes-we-fit-fitted-and-free-standin",
       "tag": "p",
       "text": "Yes. We fit fitted and free-standing Victorian style baths, as well as showers, toilets, basins, vanity units, heated towel rails, cabinets and mirrors."
     },
     {
+      "key": "h3-can-you-redesign-my-bathroom-layou",
       "tag": "h3",
       "text": "Can you redesign my bathroom layout?"
     },
     {
+      "key": "p-yes-redesigning-your-existing-bath",
       "tag": "p",
       "text": "Yes. Redesigning your existing bathroom, and moving or removing bathroom parts, is part of our work. We can talk about the layout at your free home visit."
     },
     {
+      "key": "h3-can-i-buy-my-own-tiles-and-bathroo",
       "tag": "h3",
       "text": "Can I buy my own tiles and bathroom fittings?"
     },
     {
+      "key": "p-yes-you-can-buy-your-own-tiles-and",
       "tag": "p",
       "text": "Yes. You can buy your own tiles and bathroom fittings and we fit them. We also work with Clifton Trade Bathrooms Bolton."
     },
     {
+      "key": "h3-who-does-the-plumbing-and-the-elec",
       "tag": "h3",
       "text": "Who does the plumbing and the electrics?"
     },
     {
+      "key": "p-we-do-the-plumbing-ourselves-elect",
       "tag": "p",
       "text": "We do the plumbing ourselves. Electrical work, such as lights, fans and sockets, is done by our qualified electrician."
     },
     {
+      "key": "h3-what-does-your-bathroom-fitting-in",
       "tag": "h3",
       "text": "What does your bathroom fitting include?"
     },
     {
+      "key": "p-redesigning-your-existing-bathroom",
       "tag": "p",
       "text": "Redesigning your existing bathroom, moving and removing bathroom parts, re-plastering and redecorating, tiling and grouting, wet rooms and shower rooms, shower units and power showers, baths, en suites, heated towel rails, cabinets, mirrors, toilets, basins and vanity units."
     }

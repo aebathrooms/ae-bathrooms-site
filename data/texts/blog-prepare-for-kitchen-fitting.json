@@ -3,110 +3,137 @@
   "description": "A simple checklist to prepare your Bolton or Manchester home for a new kitchen fitting, so the job runs smoothly.",
   "items": [
     {
+      "key": "h1-how-to-prepare-for-a-new-kitchen-f",
       "tag": "h1",
       "text": "How to Prepare for a New Kitchen Fitting"
     },
     {
+      "key": "p-a-little-planning-before-the-fitte",
       "tag": "p",
       "text": "A little planning before the fitters arrive makes the job smoother. This checklist is general advice for any kitchen fitting."
     },
     {
+      "key": "h2-before-the-start",
       "tag": "h2",
       "text": "Before the start"
     },
     {
+      "key": "li-empty-the-cupboards-and-clear-the",
       "tag": "li",
       "text": "Empty the cupboards and clear the worktops."
     },
     {
+      "key": "li-plan-where-you-will-cook-and-eat-w",
       "tag": "li",
       "text": "Plan where you will cook and eat while the kitchen is out of use."
     },
     {
+      "key": "li-check-that-all-units-doors-worktop",
       "tag": "li",
       "text": "Check that all units, doors, worktops and appliances have been delivered."
     },
     {
+      "key": "li-decide-where-each-appliance-goes",
       "tag": "li",
       "text": "Decide where each appliance goes."
     },
     {
+      "key": "li-keep-pets-and-children-away-from-t",
       "tag": "li",
       "text": "Keep pets and children away from the work area."
     },
     {
+      "key": "h2-make-the-decisions-early",
       "tag": "h2",
       "text": "Make the decisions early"
     },
     {
+      "key": "li-handles-and-finishes",
       "tag": "li",
       "text": "Handles and finishes"
     },
     {
+      "key": "li-worktop-edges-and-cut-outs",
       "tag": "li",
       "text": "Worktop edges and cut-outs"
     },
     {
+      "key": "li-the-position-of-the-sink-and-hob",
       "tag": "li",
       "text": "The position of the sink and hob"
     },
     {
+      "key": "h2-on-the-day",
       "tag": "h2",
       "text": "On the day"
     },
     {
+      "key": "p-make-sure-the-fitters-can-get-to-t",
       "tag": "p",
       "text": "Make sure the fitters can get to the room, and tell them about anything unusual, such as a tricky wall or an old pipe you know about."
     },
     {
+      "key": "h2-what-we-do",
       "tag": "h2",
       "text": "What we do"
     },
     {
+      "key": "p-we-remove-your-old-kitchen-and-fit",
       "tag": "p",
       "text": "We remove your old kitchen and fit the units, worktops and appliances. Call us for a free home visit in Bolton or Manchester and we will measure the job."
     },
     {
+      "key": "h2-you-cannot-use-the-kitchen",
       "tag": "h2",
       "text": "You cannot use the kitchen"
     },
     {
+      "key": "p-the-kitchen-cannot-be-used-during",
       "tag": "p",
       "text": "The kitchen cannot be used during the work, so plan your meals. A microwave, a kettle and some ready meals in another room make life easier. You can stay at home during the work."
     },
     {
+      "key": "h2-clear-the-room",
       "tag": "h2",
       "text": "Clear the room"
     },
     {
+      "key": "p-empty-the-cupboards-and-move-food",
       "tag": "p",
       "text": "Empty the cupboards and move food, dishes and small items out of the kitchen. Remove anything fragile from nearby rooms and shelves, as there will be dust."
     },
     {
+      "key": "h2-make-space-outside",
       "tag": "h2",
       "text": "Make space outside"
     },
     {
+      "key": "p-we-hire-a-skip-for-the-waste-so-it",
       "tag": "p",
       "text": "We hire a skip for the waste, so it helps if there is space for it and for deliveries. Tell us about parking and any access problems at the free home visit."
     },
     {
+      "key": "h2-pets-and-children",
       "tag": "h2",
       "text": "Pets and children"
     },
     {
+      "key": "p-keep-pets-and-children-away-from-t",
       "tag": "p",
       "text": "Keep pets and children away from the working area. There are tools, units and open pipework during the work."
     },
     {
+      "key": "h2-read-more",
       "tag": "h2",
       "text": "Read more"
     },
     {
+      "key": "h2-free-quote-with-home-visit-in-bolt",
       "tag": "h2",
       "text": "Free quote with home visit in Bolton and Manchester"
     },
     {
+      "key": "p-we-visit-your-home-measure-the-job",
       "tag": "p",
       "text": "We visit your home, measure the job and give you a free quote, with no obligation. Call or WhatsApp us on 07707 768330."
     }

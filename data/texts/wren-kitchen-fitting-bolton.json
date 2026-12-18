@@ -3,294 +3,367 @@
   "description": "Wren kitchen fitting in Bolton and Manchester. Clean fitting from a ready drawing. 12 months guarantee on labour. Free quote with home visit.",
   "items": [
     {
+      "key": "h1-wren-kitchen-fitting-in-bolton-and",
       "tag": "h1",
       "text": "Wren Kitchen Fitting in Bolton and Manchester"
     },
     {
+      "key": "p-we-fit-wren-kitchens-in-bolton-man",
       "tag": "p",
       "text": "We fit Wren kitchens in Bolton, Manchester and nearby areas. You choose your kitchen at Wren and we fit it for you. Every job comes with a 12 months guarantee on our labour, and we are insured with Covea Insurance (£1,000,000)."
     },
     {
+      "key": "h2-what-is-included",
       "tag": "h2",
       "text": "What is included"
     },
     {
+      "key": "li-removing-your-old-kitchen",
       "tag": "li",
       "text": "Removing your old kitchen"
     },
     {
+      "key": "li-all-plumbing-work",
       "tag": "li",
       "text": "All plumbing work"
     },
     {
+      "key": "li-preparation-of-walls-floor-and-cei",
       "tag": "li",
       "text": "Preparation of walls, floor and ceiling"
     },
     {
+      "key": "li-plasterboard-and-plastering",
       "tag": "li",
       "text": "Plasterboard and plastering"
     },
     {
+      "key": "li-removing-walls-for-open-plan-kitch",
       "tag": "li",
       "text": "Removing walls for open-plan kitchens"
     },
     {
+      "key": "li-base-wall-and-tall-units",
       "tag": "li",
       "text": "Base, wall and tall units"
     },
     {
+      "key": "li-laminate-and-wooden-worktops",
       "tag": "li",
       "text": "Laminate and wooden worktops"
     },
     {
+      "key": "li-cut-outs-for-the-sink-and-hob",
       "tag": "li",
       "text": "Cut-outs for the sink and hob"
     },
     {
+      "key": "li-handles-plinths-and-end-panels",
       "tag": "li",
       "text": "Handles, plinths and end panels"
     },
     {
+      "key": "li-breakfast-bars",
       "tag": "li",
       "text": "Breakfast bars"
     },
     {
+      "key": "li-sink-and-taps",
       "tag": "li",
       "text": "Sink and taps"
     },
     {
+      "key": "li-oven-and-hob",
       "tag": "li",
       "text": "Oven and hob"
     },
     {
+      "key": "li-extractor-hood",
       "tag": "li",
       "text": "Extractor hood"
     },
     {
+      "key": "li-dishwasher-and-washing-machine",
       "tag": "li",
       "text": "Dishwasher and washing machine"
     },
     {
+      "key": "li-fridge-and-freezer",
       "tag": "li",
       "text": "Fridge and freezer"
     },
     {
+      "key": "li-sockets-and-lighting",
       "tag": "li",
       "text": "Sockets and lighting*"
     },
     {
+      "key": "li-tiling-and-splashbacks",
       "tag": "li",
       "text": "Tiling and splashbacks"
     },
     {
+      "key": "li-vinyl-lvt-or-tiled-floors",
       "tag": "li",
       "text": "Vinyl (LVT) or tiled floors"
     },
     {
+      "key": "li-ceiling-spotlights",
       "tag": "li",
       "text": "Ceiling spotlights*"
     },
     {
+      "key": "li-radiators",
       "tag": "li",
       "text": "Radiators"
     },
     {
+      "key": "li-painting",
       "tag": "li",
       "text": "Painting"
     },
     {
+      "key": "li-silicone-and-cleaning",
       "tag": "li",
       "text": "Silicone and cleaning"
     },
     {
+      "key": "p-gas-and-electrical-work-is-done-by",
       "tag": "p",
       "text": "* Gas and electrical work is done by certified specialists. Granite and quartz worktops are made and fitted by a specialist company."
     },
     {
+      "key": "h2-which-kitchen-suits-you",
       "tag": "h2",
       "text": "Which kitchen suits you?"
     },
     {
+      "key": "h3-you-have-not-ordered-yet",
       "tag": "h3",
       "text": "You have not ordered yet"
     },
     {
+      "key": "p-best-if-the-whole-room-needs-doing",
       "tag": "p",
       "text": "Best if the whole room needs doing"
     },
     {
+      "key": "li-we-visit-and-look-at-the-room",
       "tag": "li",
       "text": "We visit and look at the room"
     },
     {
+      "key": "li-you-choose-your-kitchen-at-wren",
       "tag": "li",
       "text": "You choose your kitchen at Wren"
     },
     {
+      "key": "li-we-take-out-the-old-kitchen",
       "tag": "li",
       "text": "We take out the old kitchen"
     },
     {
+      "key": "li-we-fit-the-new-one-and-finish-the",
       "tag": "li",
       "text": "We fit the new one and finish the room"
     },
     {
+      "key": "h3-you-already-have-your-wren-kitchen",
       "tag": "h3",
       "text": "You already have your Wren kitchen"
     },
     {
+      "key": "p-best-if-it-is-ordered-or-delivered",
       "tag": "p",
       "text": "Best if it is ordered or delivered"
     },
     {
+      "key": "li-we-work-from-your-wren-drawing",
       "tag": "li",
       "text": "We work from your Wren drawing"
     },
     {
+      "key": "li-units-and-worktops-fitted",
       "tag": "li",
       "text": "Units and worktops fitted"
     },
     {
+      "key": "li-appliances-fitted",
       "tag": "li",
       "text": "Appliances fitted"
     },
     {
+      "key": "li-old-kitchen-removed-if-you-need",
       "tag": "li",
       "text": "Old kitchen removed if you need"
     },
     {
+      "key": "h2-your-kitchen-day-by-day",
       "tag": "h2",
       "text": "Your kitchen, day by day*"
     },
     {
+      "key": "p-this-is-the-average-for-our-kitche",
       "tag": "p",
       "text": "* This is the average for our kitchen projects. More complex projects take a little longer, and simpler ones can take less."
     },
     {
+      "key": "h2-materials-and-waste",
       "tag": "h2",
       "text": "Materials and waste"
     },
     {
+      "key": "p-you-choose-and-order-your-kitchen",
       "tag": "p",
       "text": "You choose and order your kitchen and appliances from Wren. We fit them for you."
     },
     {
+      "key": "p-we-buy-the-plasterboard-plumbing-m",
       "tag": "p",
       "text": "We buy the plasterboard, plumbing materials and everything needed for the preparation. You can see the receipts and check exactly what we bought, so everything is transparent."
     },
     {
+      "key": "p-we-hire-a-skip-for-the-old-kitchen",
       "tag": "p",
       "text": "We hire a skip for the old kitchen and rubble, or you can hire your own if you prefer."
     },
     {
+      "key": "h2-how-it-works",
       "tag": "h2",
       "text": "How it works"
     },
     {
+      "key": "p-call-whatsapp-or-email-us",
       "tag": "p",
       "text": "Call, WhatsApp or email us."
     },
     {
+      "key": "p-usually-within-a-few-days-of-your",
       "tag": "p",
       "text": "Usually within a few days of your call, with a quote and no obligation."
     },
     {
+      "key": "p-simple-fair-payment-as-the-work-pr",
       "tag": "p",
       "text": "Simple, fair payment as the work progresses, in two easy stages."
     },
     {
+      "key": "p-12-months-guarantee-on-our-labour",
       "tag": "p",
       "text": "12 months guarantee on our labour."
     },
     {
+      "key": "h3-you-deal-with-adrian-directly",
       "tag": "h3",
       "text": "You deal with Adrian directly"
     },
     {
+      "key": "p-no-call-centre-and-no-salesman-adr",
       "tag": "p",
       "text": "No call centre and no salesman. Adrian Ivanov comes to see your kitchen, gives you the quote and answers the phone. Most kitchens are ready in about 1 week, larger ones can take up to 2 weeks. Gas and electrical work is done by certified specialists."
     },
     {
+      "key": "h2-why-choose-ae-bathrooms-and-kitche",
       "tag": "h2",
       "text": "Why choose AE Bathrooms and Kitchens Fitters in Bolton and Manchester"
     },
     {
+      "key": "li-free-quote-with-home-visit-no-obli",
       "tag": "li",
       "text": "Free quote with home visit, no obligation"
     },
     {
+      "key": "li-12-months-guarantee-on-our-labour",
       "tag": "li",
       "text": "12 months guarantee on our labour"
     },
     {
+      "key": "li-insured-with-covea-insurance-1-000",
       "tag": "li",
       "text": "Insured with Covea Insurance, £1,000,000, valid until 23 October 2027"
     },
     {
+      "key": "li-working-since-2019-run-by-adrian-i",
       "tag": "li",
       "text": "Working since 2019, run by Adrian Ivanov"
     },
     {
+      "key": "li-open-every-day-8-00-to-18-00",
       "tag": "li",
       "text": "Open every day, 8:00 to 18:00"
     },
     {
+      "key": "h2-kitchen-questions",
       "tag": "h2",
       "text": "Kitchen questions"
     },
     {
+      "key": "h3-how-long-does-a-new-kitchen-take",
       "tag": "h3",
       "text": "How long does a new kitchen take?"
     },
     {
+      "key": "p-on-average-about-1-week-larger-pro",
       "tag": "p",
       "text": "On average about 1 week. Larger projects can take up to 2 weeks."
     },
     {
+      "key": "h3-can-i-use-my-kitchen-while-you-wor",
       "tag": "h3",
       "text": "Can I use my kitchen while you work?"
     },
     {
+      "key": "p-no-the-kitchen-cannot-be-used-whil",
       "tag": "p",
       "text": "No. The kitchen cannot be used while we are working on it."
     },
     {
+      "key": "h3-how-do-i-pay",
       "tag": "h3",
       "text": "How do I pay?"
     },
     {
+      "key": "p-in-two-stages-the-first-50-once-yo",
       "tag": "p",
       "text": "In two stages. The first 50% once you can see clear progress and we have bought the building materials, and the other 50% when the work is finished."
     },
     {
+      "key": "h3-i-already-bought-a-wren-kitchen-ca",
       "tag": "h3",
       "text": "I already bought a Wren kitchen. Can you fit it?"
     },
     {
+      "key": "p-yes-send-us-your-drawing-and-we-wi",
       "tag": "p",
       "text": "Yes. Send us your drawing and we will come to see the room and give you a free quote for the fitting."
     },
     {
+      "key": "h3-do-you-do-the-gas-and-electrics",
       "tag": "h3",
       "text": "Do you do the gas and electrics?"
     },
     {
+      "key": "p-gas-and-electrical-work-is-done-by-2",
       "tag": "p",
       "text": "Gas and electrical work is done by certified specialists."
     },
     {
+      "key": "h3-is-your-work-guaranteed",
       "tag": "h3",
       "text": "Is your work guaranteed?"
     },
     {
+      "key": "p-yes-we-give-a-12-month-guarantee-o",
       "tag": "p",
       "text": "Yes, we give a 12-month guarantee on our labour, and we are insured with Covea Insurance for £1,000,000."
     },
     {
+      "key": "h2-recent-kitchens",
       "tag": "h2",
       "text": "Recent kitchens"
     },
     {
+      "key": "p-wren-is-a-trademark-of-its-owner-a",
       "tag": "p",
       "text": "Wren is a trademark of its owner. AE Bathrooms and Kitchens Fitters Ltd is a fitting company."
     }

@@ -3,118 +3,147 @@
   "description": "Answers about kitchen fitting in Bolton and Manchester: Howdens and Wren kitchens, removing the old kitchen, worktops, appliances and preparation.",
   "items": [
     {
+      "key": "h1-kitchen-faqs",
       "tag": "h1",
       "text": "Kitchen FAQs"
     },
     {
+      "key": "h3-do-you-fit-kitchens-in-bolton-and",
       "tag": "h3",
       "text": "Do you fit kitchens in Bolton and Manchester?"
     },
     {
+      "key": "p-yes-we-fit-kitchens-including-howd",
       "tag": "p",
       "text": "Yes. We fit kitchens, including Howdens and Wren kitchens."
     },
     {
+      "key": "h3-how-long-does-a-kitchen-fitting-ta",
       "tag": "h3",
       "text": "How long does a kitchen fitting take?"
     },
     {
+      "key": "p-a-kitchen-usually-takes-about-5-wo",
       "tag": "p",
       "text": "A kitchen usually takes about 5 working days. Larger or more complex projects take longer."
     },
     {
+      "key": "h3-do-you-remove-the-old-kitchen",
       "tag": "h3",
       "text": "Do you remove the old kitchen?"
     },
     {
+      "key": "p-yes-removing-your-old-kitchen-is-p",
       "tag": "p",
       "text": "Yes. Removing your old kitchen is part of our kitchen fitting."
     },
     {
+      "key": "h3-can-i-use-my-kitchen-during-the-wo",
       "tag": "h3",
       "text": "Can I use my kitchen during the work?"
     },
     {
+      "key": "p-no-the-kitchen-cannot-be-used-whil",
       "tag": "p",
       "text": "No. The kitchen cannot be used while we work."
     },
     {
+      "key": "h3-can-i-stay-at-home-during-the-work",
       "tag": "h3",
       "text": "Can I stay at home during the work?"
     },
     {
+      "key": "p-yes-you-can-stay-at-home-while-we",
       "tag": "p",
       "text": "Yes. You can stay at home while we work."
     },
     {
+      "key": "h3-what-does-your-kitchen-fitting-inc",
       "tag": "h3",
       "text": "What does your kitchen fitting include?"
     },
     {
+      "key": "p-removing-your-old-kitchen-fitting",
       "tag": "p",
       "text": "Removing your old kitchen, fitting the units (cabinets), fitting the worktops and fitting the appliances."
     },
     {
+      "key": "h3-do-you-fit-worktops-and-appliances",
       "tag": "h3",
       "text": "Do you fit worktops and appliances?"
     },
     {
+      "key": "p-yes-our-kitchen-fitting-includes-f",
       "tag": "p",
       "text": "Yes. Our kitchen fitting includes fitting the units, worktops and appliances, and removing your old kitchen."
     },
     {
+      "key": "h3-do-you-fit-howdens-kitchens",
       "tag": "h3",
       "text": "Do you fit Howdens kitchens?"
     },
     {
+      "key": "p-yes-we-fit-ready-made-howdens-kitc",
       "tag": "p",
       "text": "Yes. We fit ready-made Howdens kitchens from a ready drawing. Howdens offers its own design service and a trade discount on units; terms are set by Howdens."
     },
     {
+      "key": "h3-can-i-buy-my-howdens-kitchen-throu",
       "tag": "h3",
       "text": "Can I buy my Howdens kitchen through your trade account?"
     },
     {
+      "key": "p-yes-you-can-buy-your-howdens-kitch",
       "tag": "p",
       "text": "Yes. You can buy your Howdens kitchen through our trade account."
     },
     {
+      "key": "h3-do-you-fit-wren-kitchens",
       "tag": "h3",
       "text": "Do you fit Wren kitchens?"
     },
     {
+      "key": "p-yes-we-fit-ready-made-wren-kitchen",
       "tag": "p",
       "text": "Yes. We fit ready-made Wren kitchens from a ready drawing."
     },
     {
+      "key": "h3-how-do-i-prepare-for-a-new-kitchen",
       "tag": "h3",
       "text": "How do I prepare for a new kitchen fitting?"
     },
     {
+      "key": "h3-is-the-quote-free",
       "tag": "h3",
       "text": "Is the quote free?"
     },
     {
+      "key": "p-yes-we-visit-your-home-measure-the",
       "tag": "p",
       "text": "Yes. We visit your home, measure the job and give a free quote, with no obligation."
     },
     {
+      "key": "h3-how-do-i-pay",
       "tag": "h3",
       "text": "How do I pay?"
     },
     {
+      "key": "p-simple-and-fair-you-pay-in-two-sta",
       "tag": "p",
       "text": "Simple and fair: you pay in two stages. The first 50% once you can see clear progress and we have bought the building materials, and the other 50% when the work is finished."
     },
     {
+      "key": "h3-do-you-give-a-guarantee",
       "tag": "h3",
       "text": "Do you give a guarantee?"
     },
     {
+      "key": "p-yes-12-months-on-our-labour",
       "tag": "p",
       "text": "Yes, 12 months on our labour."
     },
     {
+      "key": "h3-can-i-see-examples-of-your-kitchen",
       "tag": "h3",
       "text": "Can I see examples of your kitchens?"
     }

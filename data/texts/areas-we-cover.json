@@ -3,242 +3,307 @@
   "description": "Bathroom and kitchen fitting in Bolton, Farnworth, Astley Bridge, Bury, Salford, Manchester and nearby areas. Free quote with home visit.",
   "items": [
     {
+      "key": "h1-areas-we-cover-around-bolton-and-m",
       "tag": "h1",
       "text": "Areas We Cover Around Bolton and Manchester"
     },
     {
+      "key": "p-our-main-base-is-bolton-we-give-a",
       "tag": "p",
       "text": "Our main base is Bolton. We give a free quote with a home visit in all these areas."
     },
     {
+      "key": "h2-explore-local-projects",
+      "tag": "h2",
+      "text": "Explore local projects"
+    },
+    {
+      "key": "h2-bolton-and-nearby-bathroom-and-kit",
       "tag": "h2",
       "text": "Bolton and nearby - bathroom and kitchen fitting"
     },
     {
+      "key": "li-bolton-and-manchester",
       "tag": "li",
       "text": "Bolton and Manchester"
     },
     {
+      "key": "li-lostock",
       "tag": "li",
       "text": "Lostock"
     },
     {
+      "key": "li-bromley-cross",
       "tag": "li",
       "text": "Bromley Cross"
     },
     {
+      "key": "li-bradshaw",
       "tag": "li",
       "text": "Bradshaw"
     },
     {
+      "key": "li-horwich-east",
       "tag": "li",
       "text": "Horwich East"
     },
     {
+      "key": "li-harwood",
       "tag": "li",
       "text": "Harwood"
     },
     {
+      "key": "li-egerton",
       "tag": "li",
       "text": "Egerton"
     },
     {
+      "key": "li-markland-hill",
       "tag": "li",
       "text": "Markland Hill"
     },
     {
+      "key": "li-heaton",
       "tag": "li",
       "text": "Heaton"
     },
     {
+      "key": "li-westhoughton",
       "tag": "li",
       "text": "Westhoughton"
     },
     {
+      "key": "li-daisy-hill",
       "tag": "li",
       "text": "Daisy Hill"
     },
     {
+      "key": "li-farnworth",
       "tag": "li",
       "text": "Farnworth"
     },
     {
+      "key": "li-astley-bridge",
       "tag": "li",
       "text": "Astley Bridge"
     },
     {
+      "key": "li-blackrod",
       "tag": "li",
       "text": "Blackrod"
     },
     {
+      "key": "li-edgworth",
       "tag": "li",
       "text": "Edgworth"
     },
     {
+      "key": "li-great-lever",
       "tag": "li",
       "text": "Great Lever"
     },
     {
+      "key": "li-little-lever",
       "tag": "li",
       "text": "Little Lever"
     },
     {
+      "key": "li-middlebrook",
       "tag": "li",
       "text": "Middlebrook"
     },
     {
+      "key": "li-over-hulton",
       "tag": "li",
       "text": "Over Hulton"
     },
     {
+      "key": "h2-bury-prestwich-and-north-bathroom",
       "tag": "h2",
       "text": "Bury, Prestwich and north - bathroom and kitchen fitting"
     },
     {
+      "key": "li-bury",
       "tag": "li",
       "text": "Bury"
     },
     {
+      "key": "li-prestwich",
       "tag": "li",
       "text": "Prestwich"
     },
     {
+      "key": "li-whitefield",
       "tag": "li",
       "text": "Whitefield"
     },
     {
+      "key": "li-radcliffe",
       "tag": "li",
       "text": "Radcliffe"
     },
     {
+      "key": "li-ainsworth",
       "tag": "li",
       "text": "Ainsworth"
     },
     {
+      "key": "li-heywood",
       "tag": "li",
       "text": "Heywood"
     },
     {
+      "key": "li-middleton",
       "tag": "li",
       "text": "Middleton"
     },
     {
+      "key": "li-tottington",
       "tag": "li",
       "text": "Tottington"
     },
     {
+      "key": "h2-salford-and-west-bathroom-and-kitc",
       "tag": "h2",
       "text": "Salford and west - bathroom and kitchen fitting"
     },
     {
+      "key": "li-swinton",
       "tag": "li",
       "text": "Swinton"
     },
     {
+      "key": "li-worsley",
       "tag": "li",
       "text": "Worsley"
     },
     {
+      "key": "li-eccles-north",
       "tag": "li",
       "text": "Eccles North"
     },
     {
+      "key": "li-little-hulton",
       "tag": "li",
       "text": "Little Hulton"
     },
     {
+      "key": "li-walkden",
       "tag": "li",
       "text": "Walkden"
     },
     {
+      "key": "li-salford",
       "tag": "li",
       "text": "Salford"
     },
     {
+      "key": "li-pendleton",
       "tag": "li",
       "text": "Pendleton"
     },
     {
+      "key": "li-seedley",
       "tag": "li",
       "text": "Seedley"
     },
     {
+      "key": "li-ordsall",
       "tag": "li",
       "text": "Ordsall"
     },
     {
+      "key": "li-boothstown",
       "tag": "li",
       "text": "Boothstown"
     },
     {
+      "key": "li-irlam",
       "tag": "li",
       "text": "Irlam"
     },
     {
+      "key": "h2-manchester-bathroom-and-kitchen-fi",
       "tag": "h2",
       "text": "Manchester - bathroom and kitchen fitting"
     },
     {
+      "key": "li-manchester",
       "tag": "li",
       "text": "Manchester"
     },
     {
+      "key": "li-castlefield",
       "tag": "li",
       "text": "Castlefield"
     },
     {
+      "key": "li-ancoats",
       "tag": "li",
       "text": "Ancoats"
     },
     {
+      "key": "li-strangeways",
       "tag": "li",
       "text": "Strangeways"
     },
     {
+      "key": "li-cheetham-hill",
       "tag": "li",
       "text": "Cheetham Hill"
     },
     {
+      "key": "li-sale",
       "tag": "li",
       "text": "Sale"
     },
     {
+      "key": "li-stretford",
       "tag": "li",
       "text": "Stretford"
     },
     {
+      "key": "li-trafford",
       "tag": "li",
       "text": "Trafford"
     },
     {
+      "key": "li-urmston",
       "tag": "li",
       "text": "Urmston"
     },
     {
+      "key": "h2-leigh-and-chorley-bathroom-and-kit",
       "tag": "h2",
       "text": "Leigh and Chorley - bathroom and kitchen fitting"
     },
     {
+      "key": "li-atherton",
       "tag": "li",
       "text": "Atherton"
     },
     {
+      "key": "li-chorley",
       "tag": "li",
       "text": "Chorley"
     },
     {
+      "key": "li-hindley",
       "tag": "li",
       "text": "Hindley"
     },
     {
+      "key": "li-leigh",
       "tag": "li",
       "text": "Leigh"
     },
     {
+      "key": "li-tyldesley",
       "tag": "li",
       "text": "Tyldesley"
     },
     {
+      "key": "p-if-your-area-is-not-on-the-list-ca",
       "tag": "p",
       "text": "If your area is not on the list, call us and ask."
     }

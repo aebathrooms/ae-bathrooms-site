@@ -3,52 +3,64 @@
   "description": "Bathroom and kitchen fitters in Bolton and Manchester since 2019. Waterproof UPVC bathrooms and Howdens and Wren kitchens. 12 months guarantee on labour, fully insured, free quote with home visit. Call 07707 768330.",
   "items": [
     {
-      "tag": "h1",
-      "text": "Bathroom and Kitchen Fitting in Bolton and Manchester"
-    },
-    {
+      "key": "p-adrian-visits-homes-across-greater",
       "tag": "p",
-      "text": ""
+      "text": "Adrian visits homes across Greater Manchester to measure up and give you a free quote."
     },
     {
+      "key": "h2-from-a-bath-to-a-walk-in-shower",
       "tag": "h2",
-      "text": "Free quote with home visit in Bolton and Manchester"
+      "text": "From a bath to a walk-in shower"
     },
     {
+      "key": "p-adrian-s-team-took-out-the-bath-fi",
       "tag": "p",
-      "text": "We visit your home, measure the job and give you a free quote. No pressure, no obligation."
+      "text": "Adrian’s team took out the bath, fitted a black-framed shower and built storage into the wall. A new vanity and wall-hung toilet leave more floor space clear."
     },
     {
+      "key": "h2-behind-the-kitchen-cabinets",
       "tag": "h2",
-      "text": "What we do in Bolton and Manchester"
+      "text": "Behind the kitchen cabinets"
     },
     {
-      "tag": "h2",
-      "text": "Our work"
-    },
-    {
-      "tag": "h2",
-      "text": "What our customers say"
-    },
-    {
-      "tag": "h2",
-      "text": "Advice for Bolton and Manchester homes"
-    },
-    {
-      "tag": "h2",
-      "text": "Questions?"
-    },
-    {
-      "tag": "h2",
-      "text": "About us"
-    },
-    {
+      "key": "p-before-the-teal-units-went-in-the",
       "tag": "p",
-      "text": "AE Bathrooms and Kitchens Fitters Ltd is a Bolton company run by Adrian Ivanov. We have fitted bathrooms and kitchens since 2019."
+      "text": "Before the teal units went in, the team stripped the kitchen back to brick, ran new wiring and pipework, then plastered the walls. See each stage of the job."
     },
     {
+      "key": "h2-what-homeowners-say",
       "tag": "h2",
-      "text": "Areas we cover around Bolton and Manchester"
+      "text": "What homeowners say"
+    },
+    {
+      "key": "blockquote-fantastic-company-to-use-adrian-is",
+      "tag": "blockquote",
+      "text": "Fantastic company to use, Adrian is easy to deal with, nothing is too much trouble, old bathroom ripped out and new bathroom fitted within 5 days. Absolutely love my new bathroom, fantastic workmanship, highly recommended"
+    },
+    {
+      "key": "blockquote-adrian-and-his-colleague-fitted-ou",
+      "tag": "blockquote",
+      "text": "Adrian and his colleague fitted our kitchen and LVT flooring recently. They are extremely professional, punctual, hard working, honest and friendly."
+    },
+    {
+      "key": "blockquote-great-experience-with-ae-bathrooms",
+      "tag": "blockquote",
+      "text": "Great experience with AE Bathrooms and Kitchens Fitters Ltd. The team was professional, reliable, and hardworking throughout the project. The workmanship was excellent, everything was completed to a high standard, and the whole process was smooth and hassle-free. I’m very pleased with the results and would happily recommend them to others."
+    },
+    {
+      "key": "h2-talk-to-adrian-about-your-room",
+      "tag": "h2",
+      "text": "Talk to Adrian about your room"
+    },
+    {
+      "key": "p-adrian-runs-a-small-local-team-he",
+      "tag": "p",
+      "text": "Adrian runs a small local team. He’ll visit your home, check the layout and explain what the work involves before you decide."
+    },
+    {
+      "key": "h2-planning-your-refit",
+      "tag": "h2",
+      "text": "Planning your refit"
     }
   ]
 }

@@ -1,0 +1,108 @@
+/* Free home visit. Keep the form and shared site navigation independent. */
+main.ae-contact {
+  display: grid;
+  max-width: 1230px;
+  width: 92%;
+  margin: clamp(24px, 4vw, 64px) auto;
+  padding: 0;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  gap: clamp(24px, 6vw, 96px);
+  align-items: start;
+  color: var(--ink);
+  text-align: left;
+}
+.ae-contact h1, .ae-contact h2 {
+  margin: 0 0 .4em;
+  color: var(--ink);
+  text-align: left;
+  font: normal clamp(26px, 2.2vw, 34px)/1.15 var(--serif);
+  letter-spacing: -.025em;
+}
+.ae-contact h1 { font-size: clamp(42px, 5vw, 76px); }
+.ae-contact p, .ae-contact ol { margin: 0; color: var(--muted); line-height: 1.55; }
+.ae-contact .ae-contact-intro > p { font-size: clamp(17px, 1.4vw, 21px); }
+.ae-contact .ae-information { padding-top: 24px; margin-top: 28px; border-top: 1px solid var(--line); }
+.ae-information a { overflow-wrap: anywhere; }
+.ae-information ol { padding-left: 1.35em; }
+.ae-information li { margin-bottom: .35em; padding-inline-start: .25em; }
+.ae-information li::marker { color: var(--olive); font-weight: 700; }
+.ae-contact .ae-chat, .ae-contact .ae-call, #quote .ae-fields button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  background: var(--accent);
+  min-height: 48px;
+  border-radius: 4px;
+  border: 1px solid var(--accent);
+  font: 600 16px/1.35 var(--sans);
+  padding: 12px 18px;
+  cursor: pointer;
+  text-decoration: none;
+  margin: 18px 10px 0 0;
+}
+.ae-contact .ae-chat { color: var(--accent); background: transparent; }
+.ae-contact :is(.ae-chat,.ae-call):hover, #quote .ae-fields button:hover { color: white; background: var(--ink); }
+.ae-contact #quote {
+  background: white;
+  padding: clamp(20px, 3vw, 42px);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  min-width: 0;
+}
+.ae-contact :is(#quote,#free-quote,#ae-enquiry-status) { scroll-margin-block: 110px; }
+#quote > h2 { font-size: clamp(30px, 3vw, 42px); }
+#quote form { margin: 0; }
+#quote .ae-fields {
+  margin: 24px 0 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 16px;
+}
+#quote .ae-fields legend { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+#quote .ae-fields label { display: block; min-width: 0; font-size: 16px; font-weight: 600; margin: 0; }
+#quote .ae-fields small { font-size: .88em; color: var(--muted); font-weight: 400; }
+#quote .ae-wide { grid-column: 1 / -1; }
+#quote .ae-fields :is(input:not([type=checkbox]), select, textarea) {
+  display: block;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin: 6px 0 0;
+  min-height: 48px;
+  padding: 11px 12px;
+  box-sizing: border-box;
+  background: white;
+  border: 1px solid #87958f;
+  border-radius: 4px;
+  color: var(--ink);
+  font: 400 16px/1.4 var(--sans);
+}
+#quote .ae-fields textarea { resize: vertical; }
+#quote .ae-fields ::placeholder { color: #64736e; opacity: 1; }
+.ae-contact :is(input,textarea,select,button,a):focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+#quote .ae-consent { display: flex; align-items: start; gap: 12px; }
+#quote .ae-consent label { font-size: 15px; line-height: 1.5; font-weight: 400; }
+#quote .ae-consent input { flex: 0 0 auto; margin: .15em 0 0; width: 20px; height: 20px; accent-color: var(--accent); }
+#quote .ae-fields button { width: 100%; margin: 0; min-height: 52px; }
+#quote .ae-fields:disabled button { cursor: progress; opacity: .8; }
+#quote [hidden] { display: none; }
+#ae-enquiry-status:not(:empty) { margin-top: 18px; padding: 16px; color: var(--ink); background: #e7eee6; border-left: 4px solid var(--olive); }
+#ae-enquiry-status[data-state=error] { color: #7e2a1c; background: #fff5ec; border-color: #9c3d25; }
+@media (max-width: 900px) {
+  main.ae-contact { display: flex; flex-direction: column; align-items: stretch; gap: 20px; max-width: 660px; }
+  .ae-contact .ae-contact-intro { display: contents; }
+  .ae-contact .ae-contact-intro h1 { margin: 0; }
+  .ae-contact .ae-information { order: 2; margin-top: 0; padding-top: 18px; }
+  .ae-contact .ae-information:first-of-type { order: 1; }
+  .ae-contact #quote { order: 0; }
+}
+@media (max-width: 540px) {
+  #quote .ae-fields { grid-template-columns: minmax(0,1fr); gap: 14px; }
+  .ae-contact #quote { padding: 20px 16px; }
+  #quote .ae-fields select { padding-inline: 6px; }
+  .ae-contact .ae-call, .ae-contact .ae-chat { width: 100%; margin-right: 0; }
+}
