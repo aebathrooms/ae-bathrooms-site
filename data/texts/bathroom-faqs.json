@@ -16,11 +16,39 @@
     },
     {
       "tag": "h3",
+      "text": "How long does a bathroom fitting take?"
+    },
+    {
+      "tag": "p",
+      "text": "A bathroom usually takes about 5 working days on average. A UPVC panel bathroom usually takes 4 to 5 working days. More complex projects take a little longer, and simpler ones can take less."
+    },
+    {
+      "tag": "h3",
+      "text": "Will I have a toilet during the work?"
+    },
+    {
+      "tag": "p",
+      "text": "If you do not have another toilet in the house, we refit your toilet every evening, so you can use it overnight."
+    },
+    {
+      "tag": "h3",
+      "text": "Can I stay at home during the work?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. You can stay at home while we work."
+    },
+    {
+      "tag": "h3",
       "text": "Do you do wet rooms and shower rooms?"
     },
     {
       "tag": "p",
       "text": "Yes. Wet rooms and shower rooms are part of our bathroom work."
+    },
+    {
+      "tag": "h3",
+      "text": "What is the difference between a wet room and a walk-in shower?"
     },
     {
       "tag": "h3",
@@ -32,22 +60,6 @@
     },
     {
       "tag": "h3",
-      "text": "Do you remove and move bathroom parts?"
-    },
-    {
-      "tag": "p",
-      "text": "Yes. We move and remove bathroom parts as part of a bathroom redesign."
-    },
-    {
-      "tag": "h3",
-      "text": "What is the difference between a wet room and a walk-in shower?"
-    },
-    {
-      "tag": "p",
-      "text": "A wet room has a fully waterproofed floor and walls, and the floor slopes to a drain. A walk-in shower is a shower area you step into, and it can still use a shower tray. We fit wet rooms and shower rooms. See our guide on the blog."
-    },
-    {
-      "tag": "h3",
       "text": "Waterproof UPVC panels or tiles: which is better?"
     },
     {
@@ -56,27 +68,11 @@
     },
     {
       "tag": "h3",
-      "text": "Do you fit free-standing baths?"
+      "text": "Can UPVC panels go over my old tiles?"
     },
     {
       "tag": "p",
-      "text": "Yes. We fit fitted and free-standing Victorian style baths, as well as showers, toilets, basins, vanity units, heated towel rails, cabinets and mirrors."
-    },
-    {
-      "tag": "h3",
-      "text": "Do you fit en suites?"
-    },
-    {
-      "tag": "p",
-      "text": "Yes, en suites are part of our bathroom work."
-    },
-    {
-      "tag": "h3",
-      "text": "Can you redesign my bathroom layout?"
-    },
-    {
-      "tag": "p",
-      "text": "Yes. Redesigning your existing bathroom, and moving or removing bathroom parts, is part of our work. We can talk about the layout at your free home visit."
+      "text": "Yes, they can, if the base is good. This is the customer's choice, and it can save money on labour and materials."
     },
     {
       "tag": "h3",
@@ -88,11 +84,35 @@
     },
     {
       "tag": "h3",
-      "text": "Do you fit bathrooms in Manchester?"
+      "text": "Do you fit free-standing baths?"
     },
     {
       "tag": "p",
-      "text": "Yes. We fit bathrooms in Bolton and Manchester and in the areas on our Areas we cover page."
+      "text": "Yes. We fit fitted and free-standing Victorian style baths, as well as showers, toilets, basins, vanity units, heated towel rails, cabinets and mirrors."
+    },
+    {
+      "tag": "h3",
+      "text": "Can you redesign my bathroom layout?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. Redesigning your existing bathroom, and moving or removing bathroom parts, is part of our work. We can talk about the layout at your free home visit."
+    },
+    {
+      "tag": "h3",
+      "text": "Can I buy my own tiles and bathroom fittings?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. You can buy your own tiles and bathroom fittings and we fit them. We also work with Clifton Trade Bathrooms Bolton."
+    },
+    {
+      "tag": "h3",
+      "text": "Who does the plumbing and the electrics?"
+    },
+    {
+      "tag": "p",
+      "text": "We do the plumbing ourselves. Electrical work, such as lights, fans and sockets, is done by our qualified electrician."
     },
     {
       "tag": "h3",
@@ -101,22 +121,6 @@
     {
       "tag": "p",
       "text": "Redesigning your existing bathroom, moving and removing bathroom parts, re-plastering and redecorating, tiling and grouting, wet rooms and shower rooms, shower units and power showers, baths, en suites, heated towel rails, cabinets, mirrors, toilets, basins and vanity units."
-    },
-    {
-      "tag": "h3",
-      "text": "Do you fit vanity units, heated towel rails, cabinets and mirrors?"
-    },
-    {
-      "tag": "p",
-      "text": "Yes, all of these are part of our bathroom fitting."
-    },
-    {
-      "tag": "h3",
-      "text": "Do you fit showers?"
-    },
-    {
-      "tag": "p",
-      "text": "Yes. We fit shower units and power showers, and we build shower rooms and wet rooms."
     }
   ]
 }
