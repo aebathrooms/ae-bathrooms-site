@@ -7,6 +7,34 @@
       "text": "Contact"
     },
     {
+      "tag": "p",
+      "text": "Call, WhatsApp or send the form. We will arrange a free home visit and quote."
+    },
+    {
+      "tag": "h2",
+      "text": "Contact details"
+    },
+    {
+      "tag": "h2",
+      "text": "How it works"
+    },
+    {
+      "tag": "li",
+      "text": "Send the form, call or WhatsApp us."
+    },
+    {
+      "tag": "li",
+      "text": "We arrange a free home visit."
+    },
+    {
+      "tag": "li",
+      "text": "We measure the job and give you a free quote, with no obligation."
+    },
+    {
+      "tag": "h2",
+      "text": "Where we work"
+    },
+    {
       "tag": "h2",
       "text": "Ask for a free home visit"
     },

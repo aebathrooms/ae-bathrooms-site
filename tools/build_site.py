@@ -125,3 +125,12 @@ for _f in root.glob("*.html"):
     _s = _f.read_text(encoding="utf-8")
     if "<header" in _s and 'id="sv-link"' not in _s:
         _f.write_text(_s.replace("</header>", "</header>" + _SV, 1), encoding="utf-8")
+
+# Street address removed from the footer at the owner's request (privacy.html is left as it is)
+_ADDR = " \u00b7 17 Duddon Avenue, Bolton, BL2 5EZ"
+for _f in root.glob("*.html"):
+    if _f.name == "privacy.html":
+        continue
+    _s = _f.read_text(encoding="utf-8")
+    if _ADDR in _s:
+        _f.write_text(_s.replace(_ADDR, ""), encoding="utf-8")
