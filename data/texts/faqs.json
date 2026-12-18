@@ -12,7 +12,7 @@
     },
     {
       "tag": "p",
-      "text": "On average about 1 week. Larger projects can take up to 2 weeks."
+      "text": "A bathroom usually takes about 5 working days, and a UPVC bathroom 4 to 5 working days. On average, a kitchen takes about 5 working days. Larger or more complex projects take longer."
     },
     {
       "tag": "h3",
@@ -27,8 +27,20 @@
       "text": "Which areas do you cover?"
     },
     {
+      "tag": "h3",
+      "text": "Will I have a toilet during a bathroom fitting?"
+    },
+    {
       "tag": "p",
-      "text": "Bolton, Manchester and nearby areas, including Farnworth, Astley Bridge, Bury, Salford and Manchester. See Areas we cover for the full list."
+      "text": "If you do not have another toilet in the house, we refit your toilet every evening, so you can use it overnight."
+    },
+    {
+      "tag": "h3",
+      "text": "Can I stay at home during the work?"
+    },
+    {
+      "tag": "p",
+      "text": "Yes. You can stay at home while we work. During a kitchen fitting the kitchen cannot be used."
     },
     {
       "tag": "h3",
@@ -56,27 +68,19 @@
     },
     {
       "tag": "h3",
-      "text": "When are you open?"
+      "text": "Can I buy my own tiles and bathroom fittings?"
     },
     {
       "tag": "p",
-      "text": "Every day, 8:00 to 18:00."
+      "text": "Yes. You can buy your own tiles and bathroom fittings and we fit them. We also work with Clifton Trade Bathrooms Bolton."
     },
     {
       "tag": "h3",
-      "text": "Do you cover Farnworth and Astley Bridge?"
+      "text": "Who does the plumbing and the electrics?"
     },
     {
       "tag": "p",
-      "text": "Yes. Farnworth and Astley Bridge are on our list of areas, together with Bolton, Bury, Salford and Manchester."
-    },
-    {
-      "tag": "h3",
-      "text": "Do you cover Salford and Manchester?"
-    },
-    {
-      "tag": "p",
-      "text": "Yes. See Areas we cover for the full list, including Salford, Swinton, Worsley, Castlefield and Ancoats."
+      "text": "We do the plumbing ourselves. Electrical work, such as lights, fans and sockets, is done by our qualified electrician."
     },
     {
       "tag": "h3",
@@ -88,27 +92,7 @@
     },
     {
       "tag": "h3",
-      "text": "Is there a charge for the home visit?"
-    },
-    {
-      "tag": "p",
-      "text": "No. The home visit and the quote are free, with no obligation."
-    },
-    {
-      "tag": "h3",
       "text": "Can I see examples of your work?"
-    },
-    {
-      "tag": "p",
-      "text": "Yes. See photos of our projects on the Our work page, or ask us to show you examples when we visit."
-    },
-    {
-      "tag": "h3",
-      "text": "How do I contact you?"
-    },
-    {
-      "tag": "p",
-      "text": "Call or WhatsApp 07707 768330, or email aebathroomsandkitchensfitters@gmail.com. We are open every day, 8:00 to 18:00."
     },
     {
       "tag": "h3",
@@ -123,32 +107,12 @@
       "text": "Can I see reviews?"
     },
     {
-      "tag": "p",
-      "text": "Yes. Our Google profile has a 5-star rating. There is a link to it on our home page."
-    },
-    {
       "tag": "h3",
       "text": "How do I know AE Bathrooms and Kitchens Fitters Ltd is a real company?"
     },
     {
       "tag": "p",
       "text": "We are a limited company, Companies House number 11965776, working since 2019. We are insured with Covea Insurance (£1,000,000, valid until 23 October 2027) and our labour has a 12 months guarantee."
-    },
-    {
-      "tag": "h3",
-      "text": "How do I book a free home visit?"
-    },
-    {
-      "tag": "p",
-      "text": "Call or WhatsApp 07707 768330, email aebathroomsandkitchensfitters@gmail.com, or use the form on our Contact page. We are open every day, 8:00 to 18:00."
-    },
-    {
-      "tag": "h3",
-      "text": "Who is Adrian Ivanov?"
-    },
-    {
-      "tag": "p",
-      "text": "Adrian Ivanov is the owner of AE Bathrooms and Kitchens Fitters Ltd. See the About Adrian page."
     }
   ]
 }
