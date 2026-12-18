@@ -3,44 +3,47 @@ media:
   output: /images
 content:
   - name: projects
-    label: "Our work - Проекти (снимки преди/след)"
+    label: "Our work / Проекти"
     type: collection
-    path: data/projects
+    path: data/projects-new
     format: json
-    filename: "{primary}.json"
+    filename: "{year}-{month}-{day}-{primary}.json"
+    subfolders: false
     view:
       primary: title
-      fields: [area, order]
+      fields: [title, area, order]
     fields:
-      - { name: title, label: "Title / Заглавие (напр. Bathroom refit, Bolton)", type: string, required: true }
-      - { name: order, label: "Position / Място в списъка (1 = първи)", type: number }
-      - name: work
-        label: "Work / Вид работа"
+      - { name: title, label: "Title / Заглавие на английски", type: string, required: true }
+      - { name: order, label: "Position / Подредба (по-малките числа са първи)", type: number }
+      - name: service
+        label: "Room / Помещение"
         type: select
         options:
-          values: [Bathroom fitting, Kitchen fitting]
-        required: true
+          values: [bathroom, kitchen]
+      - { name: work, label: "Work carried out / Описание на извършената работа", type: text, required: true }
       - { name: area, label: "Area / Район", type: string, required: true }
-      - { name: days, label: "Days / Дни (по желание)", type: string }
+      - { name: days, label: "Days / Брой дни", type: number, options: { min: 1 } }
       - name: photos
-        label: "Photos / Снимки (Add item = още една снимка)"
+        label: "Photos / Снимки"
         type: object
         list: true
+        required: true
         fields:
           - { name: image, label: "Photo / Снимка", type: image, required: true }
           - name: label
-            label: "Before or After / Преди или След"
+            label: "Stage / Етап на проекта"
             type: select
             options:
-              values: [Before, After, Photo]
-          - { name: alt, label: "Description / Описание (по желание - ако е празно, се попълва само)", type: string }
+              values: [Before, During, After, Photo]
+          - { name: ratio, label: "Ratio / Пропорции (например 3/4)", type: string }
+          - { name: alt, label: "Photo description / Описание на снимката на английски", type: string }
   - name: site
     label: "Phone and opening hours / Телефон и часове"
     type: file
     path: data/site.json
     format: json
     fields:
-      - { name: phone, label: Phone (UK format, e.g. 07707 768330 - also used for Call and WhatsApp), type: string, required: true }
+      - { name: phone, label: "Phone (UK format, e.g. 07707 768330 - also used for Call and WhatsApp)", type: string, required: true }
       - { name: email, label: Email, type: string, required: true }
       - { name: open_time, label: Opens (e.g. 8:00), type: string, required: true }
       - { name: close_time, label: Closes (e.g. 18:00), type: string, required: true }
@@ -53,9 +56,10 @@ content:
       - { name: title, label: Page title in Google (SEO), type: string }
       - { name: description, label: Short description in Google (SEO), type: text }
       - name: items
-        label: Text lines in order of the page
+        label: Text on the page
         type: object
         list: true
         fields:
-          - { name: tag, label: Type (do not change - p text, h1/h2/h3 headings, li list item), type: string }
+          - { name: key, label: "Field ID / Идентификатор", type: string, required: true, readonly: true }
+          - { name: tag, label: "Element / Елемент", type: string, readonly: true }
           - { name: text, label: Text, type: text }
