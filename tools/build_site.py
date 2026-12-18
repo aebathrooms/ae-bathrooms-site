@@ -119,3 +119,9 @@ _s = _owf.read_text(encoding="utf-8")
 if 'id="ow-fit"' not in _s:
     _a, _b, _c = _s.rpartition("</body>")
     _owf.write_text(_a + _OW + _b + _c, encoding="utf-8")
+
+_SV = r"""<script id="sv-link">(function(d){var h=d.querySelector('header');if(!h||h.querySelector('a[href="/saving-tips"]'))return;var b=[].slice.call(h.querySelectorAll('a[href="/blog"]'));b.forEach(function(x){var n=x.cloneNode(true);n.setAttribute('href','/saving-tips');n.textContent='Saving tips';x.parentNode.insertBefore(n,x.nextSibling)})})(document)</script>"""
+for _f in root.glob("*.html"):
+    _s = _f.read_text(encoding="utf-8")
+    if "<header" in _s and 'id="sv-link"' not in _s:
+        _f.write_text(_s.replace("</header>", "</header>" + _SV, 1), encoding="utf-8")
