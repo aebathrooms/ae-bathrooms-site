@@ -45,7 +45,7 @@ h3{font-size:clamp(1.42rem,2.1vw,1.9rem)}
 .stars{color:#986123;letter-spacing:2px;white-space:nowrap}
 .opening h1{margin:12px auto;font-size:clamp(2.7rem,4.5vw,4.65rem);letter-spacing:-.033em}
 .opening em{color:var(--olive);font-weight:400}
-.opening>p{font-size:clamp(18px,1.45vw,22px);color:var(--muted);max-width:54em;margin:auto;line-height:1.45}
+.opening>p{text-wrap:balance;font-size:clamp(18px,1.45vw,22px);color:var(--muted);max-width:54em;margin:auto;line-height:1.45}
 .rooms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:clamp(24px,2.55vw,42px)}
 .room,.case-img{display:flex;position:relative;overflow:hidden;isolation:isolate;text-align:left;color:white;align-items:flex-end;text-decoration:none;background:#34443c}
 .room{height:clamp(315px,min(32vw,54vh),510px);justify-content:space-between;padding:clamp(20px,2.25vw,36px)}
@@ -184,7 +184,7 @@ h3{font-size:clamp(1.42rem,2.1vw,1.9rem)}
  .visit{font-size:14px;min-height:42px;padding:10px 11px}.visit span{display:none}
  .opening{padding-top:17px}
  .rating{font-size:13px;gap:8px}.rating .stars{letter-spacing:1px}
- .opening h1{font-size:clamp(30px,8.85vw,45px);max-width:14em;line-height:1.1;margin:11px auto 13px;text-wrap:pretty}
+ .opening h1{font-size:clamp(30px,8.85vw,45px);max-width:14em;line-height:1.1;margin:11px auto 13px;text-wrap:balance}
  .opening>p{font-size:16px;max-width:30em;line-height:1.38}
  .rooms{grid-template-columns:1fr;gap:12px;margin-top:18px}
  .room{height:clamp(166px,min(53vw,24vh),273px);padding:17px 18px}
