@@ -55,15 +55,16 @@ def shell(slug, c, main, head):
         extras='<link rel="stylesheet" href="/assets/gallery.css"><script defer src="/assets/gallery.js"></script>'
     if slug=='contact':extras='<link rel="stylesheet" href="/assets/enquiries.css">'
     if slug=='blog':extras='<script defer src="/assets/guides.js"></script>'
-    dock='' if slug=='contact' else f'''<div class="dock" aria-label="Contact Adrian">
-<a class="button" href="tel:{c['tel']}">Call Adrian</a>
+    dock='' if slug=='contact' else f'''<div class="dock" role="group" aria-label="Contact Adrian">
+<a class="button" href="{url}">Free quote</a>
+<a class="button outline" href="tel:{c['tel']}">Call Adrian</a>
 <a class="button outline" href="https://wa.me/{c['wa']}">WhatsApp</a></div>'''
     return f'''<!doctype html>
 <html lang="en-GB">
 <head>
 {head}
-<link rel="icon" href="/assets/media/logo.webp" type="image/webp">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="icon" href="/assets/media/ae-shield.png" type="image/png">
+<link rel="stylesheet" href="/assets/site.css?v=ae-shield-1">
 <script defer src="/assets/site.js"></script>
 <script defer src="/assets/enquiries.js"></script>
 {extras}
@@ -72,7 +73,7 @@ def shell(slug, c, main, head):
 <a class="skip" href="#content">Skip to content</a>
 <header class="mast">
 <div class="wide mast-inner">
-<a class="brand" href="/" aria-label="AE Bathrooms and Kitchens home"><img src="/assets/media/logo.webp" width="1254" height="1254" alt="AE Bathrooms &amp; Kitchens"><span class="brand-name" aria-hidden="true">Bathrooms <span>&amp; Kitchens</span><small>Fitters Ltd</small></span></a>
+<a class="brand" href="/" aria-label="AE Bathrooms and Kitchens home"><img src="/assets/media/ae-shield.png" width="420" height="420" alt="AE Bathrooms &amp; Kitchens"><span class="brand-name" aria-hidden="true">Bathrooms <span>&amp; Kitchens</span><small>Fitters Ltd</small></span></a>
 <nav id="site-nav" aria-label="Main">{nav(LINKS)}<div class="extra-nav">{nav(EXTRA)}</div></nav>
 <a class="phone" href="tel:{c['tel']}">{c['local']}</a>
 <a class="button visit" href="{url}">Request a free visit<span aria-hidden="true">→</span></a>
@@ -100,7 +101,7 @@ def shell(slug, c, main, head):
 
 def update(slug,page,record,contact_map,convert):
     head = re.search(r'<head>(.*?)</head>',page,re.S).group(1).strip()
-    head = re.split(r'<link rel="icon" href="/assets/media/logo.webp"',head,1)[0].strip()
+    head = re.split(r'<link rel="icon" href="/assets/media/(?:logo\.webp|ae-shield\.png)"',head,1)[0].strip()
     main = MAIN.search(page).group(0)
     head,main = convert(head),convert(main)
     for k in ('title','description'):
