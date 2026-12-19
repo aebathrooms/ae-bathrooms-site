@@ -7,7 +7,7 @@
       || location.hostname !== 'aebathroomsandkitchensfittersltd.co.uk') return;
 
   // Public Maps JavaScript browser key. Restrict in Cloud to this HTTPS site and required APIs.
-  const key = 'RESTRICTED_BROWSER_KEY';
+  const key = 'AIzaSyBKN34uIa5K_VeXQRbemdfE2vddMqxokTE';
   const fallback = host.querySelector('a');
   const widget = document.createElement('gmp-place-details-compact');
   widget.setAttribute('orientation', 'horizontal');
