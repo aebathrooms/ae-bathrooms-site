@@ -216,3 +216,18 @@ h3{font-size:clamp(1.42rem,2.1vw,1.9rem)}
 }
 @media(max-width:370px){.brand-name{display:none}.brand img{width:62px}.visit{font-size:13px;padding:8px 10px}.mast-inner{gap:7px}#site-nav{grid-template-columns:1fr}.lead-links .button{width:100%}.ag .cols{columns:1}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* The complete Google card stays in view, with a separate link for blocked embeds. */
+.rating[data-google-rating]{min-height:44px;gap:8px;text-decoration:underline;text-underline-offset:.24em;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}
+.rating[data-google-rating]:hover{text-decoration-color:currentColor}
+.rating[data-google-rating] .stars{letter-spacing:0;font-size:1.24em}
+.bpill .rating{margin-block:-9px;color:var(--ink)}
+.review-card{padding:0;border:0;border-radius:12px;width:min(560px,calc(100% - 24px));max-width:none;max-height:92vh;max-height:92dvh;background:var(--paper);color:var(--ink);box-shadow:0 12px 64px #081c1955;overscroll-behavior:contain}
+.review-card::backdrop{background:rgba(13,33,30,.68)}
+.review-heading,.review-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px clamp(14px,4vw,25px)}
+.review-heading h2{font-size:clamp(1.48rem,5vw,2rem)}
+.review-heading button{border:1px solid var(--line);border-radius:50%;background:white;color:var(--accent);font:1.65rem/1 var(--sans);width:44px;height:44px;flex-shrink:0;padding:0}
+.review-heading button:hover{background:#e4e9df}
+.review-map iframe{display:block;width:100%;height:clamp(260px,43vh,335px);border:0;background:#e4e9df}
+.review-actions .button{width:100%;padding-inline:10px}
+html:has(.review-card[open]){overflow:hidden}
