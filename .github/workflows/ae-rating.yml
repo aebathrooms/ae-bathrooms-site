@@ -1,0 +1,76 @@
+name: Publish AE website with Google rating
+on:
+  # The existing Pages branch build always gives visitors a working fallback link.
+  workflow_run:
+    workflows: ["pages build and deployment", "pages-build-deployment"]
+    branches: [main]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ae-rating-deployment
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_repository.full_name == github.repository &&
+        github.event.workflow_run.head_sha == github.sha))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the browser module and build the static files
+        env:
+          MAPS_BROWSER_KEY: ${{ secrets.AE_MAPS_BROWSER_KEY }}
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import os, re, shutil
+
+          key = os.environ.get("MAPS_BROWSER_KEY", "")
+          if not re.fullmatch(r"AIza[\w-]{35}", key):
+              raise SystemExit("AE_MAPS_BROWSER_KEY is missing or invalid.")
+          out = Path("_public")
+          shutil.copytree(".", out, ignore=shutil.ignore_patterns(".git", ".github", "_public", ".pages.yml"))
+          module = out / "assets/google-rating.js"
+          text = module.read_text()
+          if text.count("RESTRICTED_BROWSER_KEY") != 1:
+              raise SystemExit("Unexpected rating configuration.")
+          module.write_text(text.replace("RESTRICTED_BROWSER_KEY", key))
+          for page in out.glob("*.html"):
+              original = page.read_bytes()
+              if b'/assets/google-rating.js"' in original:
+                  version = os.environ["GITHUB_SHA"][:12].encode()
+                  page.write_bytes(original.replace(b'/assets/google-rating.js"', b'/assets/google-rating.js?v=' + version + b'"'))
+          PY
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _public
+          retention-days: 1
+
+  publish:
+    needs: prepare
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - name: Confirm main has not changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+      - name: Deploy current site
+        id: deploy
+        uses: actions/deploy-pages@v4
