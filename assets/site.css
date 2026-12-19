@@ -23,11 +23,11 @@ h3{font-size:clamp(1.42rem,2.1vw,1.9rem)}
 .button:hover,.btn:hover{background:var(--ink);border-color:var(--ink);color:white}
 .mast{position:relative;background:white;border-bottom:1px solid var(--line);z-index:5}
 .mast-inner{height:92px;display:flex;align-items:center;justify-content:space-between;gap:clamp(18px,2vw,38px)}
-.brand{display:flex;align-items:center;flex:none;gap:8px;color:#391739}
+.brand{display:flex;align-items:center;flex:none;gap:8px;color:#193b37}
 .brand img{width:84px;flex:none;height:auto}
 .brand-name{display:block;font:400 22px/1.1 var(--serif);letter-spacing:-.025em;white-space:nowrap}
-.brand-name small{display:flex;gap:10px;align-items:center;justify-content:center;text-transform:uppercase;font:600 11px/1.2 var(--sans);letter-spacing:.27em;color:#136a60;margin-top:8px}
-.brand-name small::before,.brand-name small::after{content:"";height:1px;flex:1;background:#7bb1a5}
+.brand-name small{display:flex;gap:10px;align-items:center;justify-content:center;text-transform:uppercase;font:600 11px/1.2 var(--sans);letter-spacing:.27em;color:#805d32;margin-top:8px}
+.brand-name small::before,.brand-name small::after{content:"";height:1px;flex:1;background:#a98252}
 .about-company{display:grid;grid-template-columns:1fr minmax(190px,23%);gap:5%;align-items:center;margin-bottom:32px}
 .about-company h1{margin-bottom:20px}
 .about-company p{max-width:48em;font-size:clamp(1.05rem,1.5vw,1.35rem)}
@@ -192,8 +192,8 @@ h3{font-size:clamp(1.42rem,2.1vw,1.9rem)}
  .room:after{background:linear-gradient(to top,#091f19e6,transparent 70%)}
  .both{font-size:16px;min-height:66px;font-weight:600;color:var(--accent)}.both strong{display:none}
  .planning>div{grid-template-columns:1fr}.planning{padding-block:32px}
- .dock{display:flex;gap:12px;position:fixed;bottom:0;left:0;right:0;z-index:4;border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:white}
- .dock .button{flex:1;padding:12px 6px}
+ .dock{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,2.2vw,12px);position:fixed;bottom:0;left:0;right:0;z-index:4;border-top:1px solid var(--line);padding:12px clamp(8px,10vw - 24px,16px) calc(12px + env(safe-area-inset-bottom));background:white}
+ .dock .button{padding:8px 2px;font-size:clamp(.875rem,3.8vw,1rem)}
  #cookie>div{flex-wrap:wrap;gap:8px;padding-block:10px calc(10px + env(safe-area-inset-bottom));max-height:54vh;overflow:auto}
  body:not(.page-contact) #cookie{bottom:calc(75px + env(safe-area-inset-bottom))}
  body:not(.page-contact) #cookie>div{padding-bottom:10px}

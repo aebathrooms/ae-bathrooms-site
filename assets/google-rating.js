@@ -14,6 +14,7 @@
   widget.setAttribute('orientation', 'horizontal');
   widget.innerHTML = `
     <gmp-place-details-place-request place="ChIJ--g-75aBJy4RIplLlOE8Pso"></gmp-place-details-place-request>
+    <gmp-place-name></gmp-place-name>
     <gmp-place-rating></gmp-place-rating>
     <gmp-place-attribution></gmp-place-attribution>`;
 
