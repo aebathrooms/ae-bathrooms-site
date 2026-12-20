@@ -1,11 +1,11 @@
 {
-  "title": "Bathroom Fitters in Bolton & Manchester | AE Bathrooms",
-  "description": "Bathroom fitting in Bolton and Manchester, including UPVC panel and tiled bathrooms. 12-month labour guarantee, insured. Free home visit: 07707 768330.",
+  "title": "Bathroom Fitters & Installation in Bolton | AE Bathrooms",
+  "description": "Bathroom fitters in Bolton and Manchester: full fitted bathrooms, walk-in showers and tiling. Most ready in about 1 week. 12-month labour guarantee. 07707 768330.",
   "items": [
     {
       "key": "h1-bathroom-fitting-in-bolton-and-man",
       "tag": "h1",
-      "text": "Bathroom Fitting in Bolton and Manchester"
+      "text": "Bathroom Fitters & Full Bathroom Installation in Bolton and Manchester"
     },
     {
       "key": "p-adrian-will-check-the-plumbing-mea",
@@ -156,6 +156,16 @@
       "key": "p-gas-and-electrical-work-is-done-by",
       "tag": "p",
       "text": "Gas and electrical work is done by certified specialists."
+    },
+    {
+      "key": "h2-practical-layout-and-full-installation",
+      "tag": "h2",
+      "text": "Practical layout and full installation"
+    },
+    {
+      "key": "p-during-your-free-home-visit-adrian-m",
+      "tag": "p",
+      "text": "During your free home visit, Adrian measures the room and talks through practical layout options, such as replacing a bath with a walk-in shower, and UPVC wall panels or tiles. We then handle the installation from strip-out to final finish, with most bathrooms ready in about 1 week."
     },
     {
       "key": "h2-tiles-or-panels-which-bathroom-sui",
