@@ -36,7 +36,7 @@
 }
 .aer-switch button {border-radius:3px;letter-spacing:-.01em}
 .ae-refit button:disabled {opacity:.6;cursor:default}
-.aer-switch button:hover:not(:disabled) {background:#e5e9df}
+.aer-switch button[aria-pressed=false]:hover:not(:disabled) {background:#e5e9df}
 .aer-switch button[aria-pressed=true] {background:var(--accent);color:white}
 .aer-stage {
   --split:47%;
