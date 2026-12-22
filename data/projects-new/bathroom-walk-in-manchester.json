@@ -1,0 +1,57 @@
+{
+  "title": "Complete bathroom renovation with walk-in shower, Manchester city centre",
+  "order": 1e-06,
+  "work": "A complete bathroom renovation in 6 days. The bath was replaced with a walk-in shower with a glass screen and marble-effect wall tiles. We also fitted new pipework, a new floor, a wall-hung toilet, a vanity basin with a black tap, an LED mirror and a black heated towel rail.",
+  "area": "Manchester",
+  "days": 6,
+  "photos": [
+    {
+      "image": "/images/manchester-bathroom-before-1.jpg",
+      "label": "Before",
+      "ratio": "4/3",
+      "alt": "Old bathroom with beige tiles, bath and wall-hung toilet before the refurbishment"
+    },
+    {
+      "image": "/images/manchester-bathroom-before-2.jpg",
+      "label": "Before",
+      "ratio": "4/3",
+      "alt": "Old bathroom with a glass bath screen, mirror and basin before the refurbishment"
+    },
+    {
+      "image": "/images/manchester-bathroom-before-3.jpg",
+      "label": "Before",
+      "ratio": "4/3",
+      "alt": "Old bath with black towel on the dark tiled floor before the refurbishment"
+    },
+    {
+      "image": "/images/manchester-bathroom-before-4.jpg",
+      "label": "Before",
+      "ratio": "4/3",
+      "alt": "Old bath with brown mosaic strip before the refurbishment"
+    },
+    {
+      "image": "/images/manchester-bathroom-before-5.jpg",
+      "label": "Before",
+      "ratio": "4/3",
+      "alt": "Old chrome towel rail, bath and dark floor tiles before the refurbishment"
+    },
+    {
+      "image": "/images/manchester-bathroom-after-1.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New walk-in shower, vanity basin and LED mirror"
+    },
+    {
+      "image": "/images/manchester-bathroom-after-2.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New walk-in shower with glass screen and rainfall shower head"
+    },
+    {
+      "image": "/images/manchester-bathroom-after-3.jpg",
+      "label": "After",
+      "ratio": "3/4",
+      "alt": "New black heated towel rail, walk-in shower and wall-hung toilet"
+    }
+  ]
+}
