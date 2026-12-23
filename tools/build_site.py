@@ -63,7 +63,7 @@ def shell(slug, c, main, head):
 <html lang="en-GB">
 <head>
 {head}
-<link rel="icon" href="/assets/media/ae-shield.png" type="image/png">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/assets/media/favicon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/assets/media/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/site.css?v=ae-shield-1">
 <script defer src="/assets/site.js"></script>
 <script defer src="/assets/enquiries.js"></script>
@@ -101,7 +101,7 @@ def shell(slug, c, main, head):
 
 def update(slug,page,record,contact_map,convert):
     head = re.search(r'<head>(.*?)</head>',page,re.S).group(1).strip()
-    head = re.split(r'<link rel="icon" href="/assets/media/(?:logo\.webp|ae-shield\.png)"',head,1)[0].strip()
+    head = re.split(r'<link rel="icon" href="(?:/favicon\.ico|/assets/media/(?:logo\.webp|ae-shield\.png))"',head,1)[0].strip()
     main = MAIN.search(page).group(0)
     head,main = convert(head),convert(main)
     for k in ('title','description'):
